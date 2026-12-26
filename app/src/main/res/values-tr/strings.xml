@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TejaratNama</string>
+    <string name="title">TejaratNama</string>
+    <string name="demo_label">DEMO</string>
+    <string name="demo_data_notice">Örnek veri — DEMO</string>
+
+    <string name="nav_home">Ana sayfa</string>
+    <string name="nav_categories">Kategoriler</string>
+    <string name="nav_opportunities">Pazar fırsatları</string>
+    <string name="nav_account">Hesap</string>
+
+    <string name="home_title">Ana sayfa</string>
+    <string name="home_opportunities_title">Pazar fırsatları</string>
+    <string name="home_products_title">Popüler ürünler</string>
+    <string name="view_all">Tümünü gör</string>
+
+    <string name="categories_title">Kategoriler</string>
+    <string name="products_title">Ürün listesi</string>
+    <string name="product_detail_title">Ürün detayı</string>
+
+    <string name="label_brand">Marka</string>
+    <string name="label_model">Model</string>
+    <string name="label_category">Kategori</string>
+    <string name="price_iran">İran fiyatı</string>
+    <string name="price_turkey">Türkiye fiyatı</string>
+    <string name="price_difference">Fiyat farkı yüzdesi</string>
+    <string name="currency_toman">Toman</string>
+    <string name="currency_try">TRY</string>
+    <string name="in_stock">Stokta</string>
+    <string name="out_of_stock">Stokta yok</string>
+    <string name="converted_price">Toman karşılığı</string>
+
+    <string name="opportunities_title">Pazar fırsatları</string>
+    <string name="account_title">Hesap</string>
+    <string name="language">Dil</string>
+    <string name="lang_fa">فارسی</string>
+    <string name="lang_tr">Türkçe</string>
+    <string name="demo_account_note">Bu sürüm örnek veri kullanır ve gerçek API\'ye bağlı değildir.</string>
+    <string name="no_data">Veri yok</string>
+    <string name="higher_iran">İran daha yüksek</string>
+    <string name="higher_turkey">Türkiye daha yüksek</string>
+</resources>

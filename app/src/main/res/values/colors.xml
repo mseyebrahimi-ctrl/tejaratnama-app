@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#1e2a4a</color>
+    <color name="navy_dark">#141d36</color>
+    <color name="navy_light">#2c3a63</color>
+    <color name="green">#2e9e6b</color>
+    <color name="green_dark">#238055</color>
+    <color name="red">#d64545</color>
+    <color name="turquoise">#38afb9</color>
+    <color name="sand">#b89a72</color>
+    <color name="purple">#7c3aed</color>
+    <color name="purple_light">#ede9fe</color>
+    <color name="bg">#f2f5f9</color>
+    <color name="card">#ffffff</color>
+    <color name="muted">#4b5563</color>
+</resources>

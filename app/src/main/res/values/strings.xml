@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TejaratNama</string>
+    <string name="title">تجارت‌نما</string>
+    <string name="demo_label">DEMO</string>
+    <string name="demo_data_notice">دادهٔ نمونه — DEMO</string>
+
+    <string name="nav_home">خانه</string>
+    <string name="nav_categories">دسته‌بندی‌ها</string>
+    <string name="nav_opportunities">فرصت‌های بازار</string>
+    <string name="nav_account">حساب</string>
+
+    <string name="home_title">خانه</string>
+    <string name="home_opportunities_title">فرصت‌های بازار</string>
+    <string name="home_products_title">کالاهای پربازدید</string>
+    <string name="view_all">مشاهده همه</string>
+
+    <string name="categories_title">دسته‌بندی‌ها</string>
+    <string name="products_title">فهرست کالاها</string>
+    <string name="product_detail_title">جزئیات کالا</string>
+
+    <string name="label_brand">برند</string>
+    <string name="label_model">مدل</string>
+    <string name="label_category">دسته‌بندی</string>
+    <string name="price_iran">قیمت ایران</string>
+    <string name="price_turkey">قیمت ترکیه</string>
+    <string name="price_difference">درصد اختلاف</string>
+    <string name="currency_toman">تومان</string>
+    <string name="currency_try">TRY</string>
+    <string name="in_stock">موجود</string>
+    <string name="out_of_stock">ناموجود</string>
+    <string name="converted_price">معادل تومانی</string>
+
+    <string name="opportunities_title">فرصت‌های بازار</string>
+    <string name="account_title">حساب</string>
+    <string name="language">زبان</string>
+    <string name="lang_fa">فارسی</string>
+    <string name="lang_tr">Türkçe</string>
+    <string name="demo_account_note">این نسخهٔ نمونه است و به API واقعی متصل نیست.</string>
+    <string name="no_data">داده‌ای موجود نیست</string>
+    <string name="higher_iran">ایران بالاتر</string>
+    <string name="higher_turkey">ترکیه بالاتر</string>
+</resources>
