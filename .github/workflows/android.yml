@@ -26,11 +26,9 @@ jobs:
 
       - name: Accept Android SDK licenses and install packages
         run: |
-          yes | sdkmanager --licenses || true
-          yes | sdkmanager "platforms;android-34" "build-tools;34.0.0" || true
-        env:
-          ANDROID_HOME: ${{ env.ANDROID_HOME }}
-          ANDROID_SDK_ROOT: ${{ env.ANDROID_SDK_ROOT }}
+          SDKM=/usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager
+          yes | $SDKM --licenses || true
+          yes | $SDKM "platforms;android-34" "build-tools;34.0.0" || true
 
       - name: Set up Gradle
         uses: gradle/gradle-build-action@v3
