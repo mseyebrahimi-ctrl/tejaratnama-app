@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -25,7 +26,7 @@ import com.tejaratnama.app.ui.theme.PurpleLight
 import androidx.compose.ui.res.stringResource
 
 @Composable
-fun TopBar(title: String, lang: String, onLanguageChange: (String) -> Unit) {
+fun TopBar(title: String, lang: String, onLanguageChange: (String) -> Unit, onHelpClick: () -> Unit) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -36,6 +37,9 @@ fun TopBar(title: String, lang: String, onLanguageChange: (String) -> Unit) {
     ) {
         Text(text = title, color = Color.White, fontWeight = FontWeight.Bold, fontSize = 18.sp)
         Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            TextButton(onClick = onHelpClick) {
+                Text(text = stringResource(R.string.help_menu), color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+            }
             LanguageChip(label = stringResource(R.string.lang_fa), selected = lang == "fa", onClick = { onLanguageChange("fa") })
             LanguageChip(label = stringResource(R.string.lang_tr), selected = lang == "tr", onClick = { onLanguageChange("tr") })
         }

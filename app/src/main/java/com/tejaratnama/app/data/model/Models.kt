@@ -38,3 +38,22 @@ data class MarketOpportunity(
 ) {
     fun title(lang: String): String = if (lang == "fa") titleFa else titleTr
 }
+
+enum class TransactionStatus {
+    AGREEMENT,
+    GUARANTEE,
+    SHIPMENT,
+    DELIVERY,
+    RELEASE
+}
+
+data class Transaction(
+    val id: Long,
+    val productName: String,
+    val quantity: String,
+    val price: String,
+    val originCountry: String,
+    val deliveryLocation: String,
+    val status: TransactionStatus,
+    val isDemo: Boolean = true
+)
