@@ -20,18 +20,25 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.tejaratnama.app.R
 import com.tejaratnama.app.data.repository.MarketRepository
+import com.tejaratnama.app.data.repository.TransactionRepository
 import com.tejaratnama.app.ui.components.HeritageBackground
 import com.tejaratnama.app.ui.components.TopBar
 import com.tejaratnama.app.ui.screens.AccountScreen
 import com.tejaratnama.app.ui.screens.CategoriesScreen
+import com.tejaratnama.app.ui.screens.DealHubScreen
+import com.tejaratnama.app.ui.screens.DealRegisterScreen
+import com.tejaratnama.app.ui.screens.DealTrackScreen
+import com.tejaratnama.app.ui.screens.HelpScreen
 import com.tejaratnama.app.ui.screens.HomeScreen
 import com.tejaratnama.app.ui.screens.OpportunitiesScreen
 import com.tejaratnama.app.ui.screens.ProductDetailScreen
 import com.tejaratnama.app.ui.screens.ProductsScreen
+import com.tejaratnama.app.ui.screens.SafeDealScreen
 
 @Composable
 fun AppRoot(
     repo: MarketRepository,
+    txRepo: TransactionRepository,
     lang: String,
     onLanguageChange: (String) -> Unit
 ) {
@@ -42,13 +49,19 @@ fun AppRoot(
     HeritageBackground {
         Scaffold(
             topBar = {
-                TopBar(title = stringResource(R.string.title), lang = lang, onLanguageChange = onLanguageChange)
+                TopBar(
+                    title = stringResource(R.string.title),
+                    lang = lang,
+                    onLanguageChange = onLanguageChange,
+                    onHelpClick = { navController.navigate("help") }
+                )
             },
             bottomBar = {
                 NavigationBar {
                     BottomItem(navController, R.string.nav_home, "home", currentRoute)
                     BottomItem(navController, R.string.nav_categories, "categories", currentRoute)
                     BottomItem(navController, R.string.nav_opportunities, "opportunities", currentRoute)
+                    BottomItem(navController, R.string.nav_deal, "deal", currentRoute)
                     BottomItem(navController, R.string.nav_account, "account", currentRoute)
                 }
             }
@@ -87,6 +100,27 @@ fun AppRoot(
                 composable("opportunities") {
                     OpportunitiesScreen(repo = repo, lang = lang)
                 }
+                composable("deal") {
+                    DealHubScreen(
+                        txRepo = txRepo,
+                        lang = lang,
+                        onRegister = { navController.navigate("deal_register") },
+                        onTrack = { navController.navigate("deal_track") },
+                        onSafeDeal = { navController.navigate("safe_deal") }
+                    )
+                }
+                composable("deal_register") {
+                    DealRegisterScreen(txRepo = txRepo, lang = lang, onDone = { navController.popBackStack() })
+                }
+                composable("deal_track") {
+                    DealTrackScreen(txRepo = txRepo, lang = lang)
+                }
+                composable("safe_deal") {
+                    SafeDealScreen(lang = lang)
+                }
+                composable("help") {
+                    HelpScreen(lang = lang)
+                }
                 composable("account") {
                     AccountScreen(lang = lang, onLanguageChange = onLanguageChange)
                 }
@@ -106,6 +140,6 @@ private fun RowScope.BottomItem(
         selected = currentRoute == route,
         onClick = { navController.navigate(route) { launchSingleTop = true } },
         label = { Text(text = stringResource(labelRes)) },
-        icon = { Text(text = "•") }
+        icon = { Text(text = "\u2022") }
     )
 }
