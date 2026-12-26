@@ -1,0 +1,258 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "nameFa": "کالای دیجیتال",
+      "nameTr": "Dijital Ürünler",
+      "slug": "digital"
+    },
+    {
+      "id": 2,
+      "nameFa": "لوازم خانگی",
+      "nameTr": "Ev Aletleri",
+      "slug": "home"
+    },
+    {
+      "id": 3,
+      "nameFa": "کالاهای مصرفی و روزمره",
+      "nameTr": "Günlük Tüketim",
+      "slug": "daily"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "nameFa": "گوشی هوشمند Sony مدل A 1",
+      "nameTr": "گوشی هوشمند Sony A 1",
+      "brand": "Sony",
+      "categoryId": 1,
+      "model": "A-1",
+      "iranPrice": 1433912,
+      "turkeyPrice": 167,
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "nameFa": "لپ‌تاپ Huawei مدل Pro 2",
+      "nameTr": "لپ‌تاپ Huawei Pro 2",
+      "brand": "Huawei",
+      "categoryId": 1,
+      "model": "Pro-2",
+      "iranPrice": 2554301,
+      "turkeyPrice": 663,
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "nameFa": "هدفون بی‌سیم Lenovo مدل Max 3",
+      "nameTr": "هدفون بی‌سیم Lenovo Max 3",
+      "brand": "Lenovo",
+      "categoryId": 1,
+      "model": "Max-3",
+      "iranPrice": 6468000,
+      "turkeyPrice": 385,
+      "inStock": false
+    },
+    {
+      "id": 4,
+      "nameFa": "تبلت Samsung مدل Lite 4",
+      "nameTr": "تبلت Samsung Lite 4",
+      "brand": "Samsung",
+      "categoryId": 1,
+      "model": "Lite-4",
+      "iranPrice": 1229295,
+      "turkeyPrice": 143,
+      "inStock": false
+    },
+    {
+      "id": 5,
+      "nameFa": "ساعت هوشمند Apple مدل Ultra 5",
+      "nameTr": "ساعت هوشمند Apple Ultra 5",
+      "brand": "Apple",
+      "categoryId": 1,
+      "model": "Ultra-5",
+      "iranPrice": 766612,
+      "turkeyPrice": 964,
+      "inStock": true
+    },
+    {
+      "id": 6,
+      "nameFa": "جاروبرقی Bosch مدل X 1",
+      "nameTr": "جاروبرقی Bosch X 1",
+      "brand": "Bosch",
+      "categoryId": 2,
+      "model": "X-1",
+      "iranPrice": 4888800,
+      "turkeyPrice": 291,
+      "inStock": true
+    },
+    {
+      "id": 7,
+      "nameFa": "یخچال Arçelik مدل Plus 2",
+      "nameTr": "یخچال Arçelik Plus 2",
+      "brand": "Arçelik",
+      "categoryId": 2,
+      "model": "Plus-2",
+      "iranPrice": 722599,
+      "turkeyPrice": 84,
+      "inStock": false
+    },
+    {
+      "id": 8,
+      "nameFa": "ماشین لباسشویی Vestel مدل Smart 3",
+      "nameTr": "ماشین لباسشویی Vestel Smart 3",
+      "brand": "Vestel",
+      "categoryId": 2,
+      "model": "Smart-3",
+      "iranPrice": 4019187,
+      "turkeyPrice": 507,
+      "inStock": true
+    },
+    {
+      "id": 9,
+      "nameFa": "تلویزیون Sony مدل Eco 4",
+      "nameTr": "تلویزیون Sony Eco 4",
+      "brand": "Sony",
+      "categoryId": 2,
+      "model": "Eco-4",
+      "iranPrice": 17119200,
+      "turkeyPrice": 1019,
+      "inStock": true
+    },
+    {
+      "id": 10,
+      "nameFa": "مایکروویو Huawei مدل Premium 5",
+      "nameTr": "مایکروویو Huawei Premium 5",
+      "brand": "Huawei",
+      "categoryId": 2,
+      "model": "Premium-5",
+      "iranPrice": 4045146,
+      "turkeyPrice": 471,
+      "inStock": true
+    },
+    {
+      "id": 11,
+      "nameFa": "برنج Apple مدل پاکت 1",
+      "nameTr": "برنج Apple پاکت 1",
+      "brand": "Apple",
+      "categoryId": 3,
+      "model": "پاکت-1",
+      "iranPrice": 1804256,
+      "turkeyPrice": 669,
+      "inStock": true
+    },
+    {
+      "id": 12,
+      "nameFa": "روغن خوراکی Xiaomi مدل بطری 2",
+      "nameTr": "روغن خوراکی Xiaomi بطری 2",
+      "brand": "Xiaomi",
+      "categoryId": 3,
+      "model": "بطری-2",
+      "iranPrice": 13255200,
+      "turkeyPrice": 789,
+      "inStock": true
+    },
+    {
+      "id": 13,
+      "nameFa": "شامپو LG مدل کارتن 3",
+      "nameTr": "شامپو LG کارتن 3",
+      "brand": "LG",
+      "categoryId": 3,
+      "model": "کارتن-3",
+      "iranPrice": 1311315,
+      "turkeyPrice": 152,
+      "inStock": true
+    },
+    {
+      "id": 14,
+      "nameFa": "پودر لباسشویی Bosch مدل قوطی 4",
+      "nameTr": "پودر لباسشویی Bosch قوطی 4",
+      "brand": "Bosch",
+      "categoryId": 3,
+      "model": "قوطی-4",
+      "iranPrice": 2718961,
+      "turkeyPrice": 804,
+      "inStock": true
+    },
+    {
+      "id": 15,
+      "nameFa": "چای Arçelik مدل بسته 5",
+      "nameTr": "چای Arçelik بسته 5",
+      "brand": "Arçelik",
+      "categoryId": 3,
+      "model": "بسته-5",
+      "iranPrice": 17472000,
+      "turkeyPrice": 1040,
+      "inStock": true
+    }
+  ],
+  "opportunities": [
+    {
+      "id": 1,
+      "titleFa": "فروش خشکبار درجه یک",
+      "titleTr": "Birinci sınıf kuruyemiş satışı",
+      "goods": "خشکبار",
+      "quantity": "۵ تن",
+      "price": "120000",
+      "currency": "Toman",
+      "country": "IR",
+      "city": "تبریز"
+    },
+    {
+      "id": 2,
+      "titleFa": "پارچه نخی عمده",
+      "titleTr": "Toptan pamuklu kumaş",
+      "goods": "پارچه",
+      "quantity": "۲۰۰۰ متر",
+      "price": "45",
+      "currency": "TRY",
+      "country": "TR",
+      "city": "استانبول"
+    },
+    {
+      "id": 3,
+      "titleFa": "روغن زیتون بکر",
+      "titleTr": "Sızma zeytinyağı",
+      "goods": "روغن زیتون",
+      "quantity": "۳ تن",
+      "price": "180",
+      "currency": "TRY",
+      "country": "TR",
+      "city": "ازمیر"
+    },
+    {
+      "id": 4,
+      "titleFa": "قطعات خودرو OEM",
+      "titleTr": "OEM otomotiv parçaları",
+      "goods": "قطعات خودرو",
+      "quantity": "۱۰۰۰ عدد",
+      "price": "35",
+      "currency": "TRY",
+      "country": "TR",
+      "city": "بورسا"
+    },
+    {
+      "id": 5,
+      "titleFa": "کالای منطقه آزاد",
+      "titleTr": "Serbest bölge ürünü",
+      "goods": "کالای عمومی",
+      "quantity": "۵۰۰ کارتن",
+      "price": "9000",
+      "currency": "Toman",
+      "country": "IR",
+      "city": "ماکو"
+    },
+    {
+      "id": 6,
+      "titleFa": "ماشین‌آلات دست دوم",
+      "titleTr": "İkinci el makineler",
+      "goods": "ماشین‌آلات",
+      "quantity": "۲ دستگاه",
+      "price": "25000000",
+      "currency": "Toman",
+      "country": "IR",
+      "city": "تهران"
+    }
+  ],
+  "exchangeRate": 12000.0
+}
