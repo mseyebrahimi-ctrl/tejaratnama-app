@@ -9,8 +9,10 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import com.tejaratnama.app.data.repository.MarketRepository
 import com.tejaratnama.app.data.repository.TransactionRepository
+import com.tejaratnama.app.data.service.ApiConfig
 import com.tejaratnama.app.data.service.LocalDemoService
 import com.tejaratnama.app.data.service.LocalTransactionRepository
+import com.tejaratnama.app.data.service.RemoteMarketService
 import com.tejaratnama.app.ui.navigation.AppRoot
 import com.tejaratnama.app.ui.theme.TejaratNamaTheme
 import java.util.Locale
@@ -27,7 +29,8 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val repo = MarketRepository(LocalDemoService(this))
+        val service = if (ApiConfig.isConfigured(this)) RemoteMarketService(this) else LocalDemoService(this)
+        val repo = MarketRepository(service)
         val txRepo: TransactionRepository = LocalTransactionRepository(this)
         setContent {
             TejaratNamaTheme {
