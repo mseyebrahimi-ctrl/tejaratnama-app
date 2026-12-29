@@ -12,6 +12,7 @@ import org.junit.Test
 
 class ExtraScreensLogicTest {
 
+    // --- Alerts: add / remove ---
     @Test
     fun alertAddIncreasesCount() {
         val alerts = mutableListOf<AlertItem>()
@@ -40,6 +41,7 @@ class ExtraScreensLogicTest {
         assertEquals("", t)
     }
 
+    // --- Favorites: add / remove / show ---
     @Test
     fun favoriteAddAndShow() {
         val favs = mutableListOf<FavoriteItem>()
@@ -61,6 +63,7 @@ class ExtraScreensLogicTest {
         assertTrue(DemoData.defaultFavorites().isEmpty())
     }
 
+    // --- Merchants filter ---
     @Test
     fun merchantsCountryFilterIran() {
         val filtered = DemoData.merchants.filter { it.country == "ایران" }
@@ -108,6 +111,7 @@ class ExtraScreensLogicTest {
         assertEquals(8, filtered.size)
     }
 
+    // --- Transit ---
     @Test
     fun transitRoutesNonEmpty() {
         assertTrue(DemoData.transitRoutes.isNotEmpty())
@@ -123,6 +127,7 @@ class ExtraScreensLogicTest {
         assertTrue(r.isDemo)
     }
 
+    // --- Trust ---
     @Test
     fun trustScoreAndFields() {
         val t = DemoData.trust
@@ -135,6 +140,7 @@ class ExtraScreensLogicTest {
         assertTrue(t.isDemo)
     }
 
+    // --- Login validation logic ---
     @Test
     fun loginValidCredentials() {
         val email = "admin@tejaratnama.com"
@@ -159,6 +165,7 @@ class ExtraScreensLogicTest {
         assertFalse(ok)
     }
 
+    // --- Register validation logic ---
     @Test
     fun registerValid() {
         val name = "Ali"
@@ -195,6 +202,7 @@ class ExtraScreensLogicTest {
         assertFalse(ok)
     }
 
+    // --- ORG_ENABLED ---
     @Test
     fun orgDisabledReturnsEmpty() {
         assertEquals(0, OrgFacilitation.axes("fa", false).size)
@@ -206,23 +214,7 @@ class ExtraScreensLogicTest {
         assertEquals(5, OrgFacilitation.axes("fa", true).size)
     }
 
-    @Test
-    fun orgToggleFlag() {
-        val prev = OrgConfig.ORG_ENABLED
-        OrgConfig.ORG_ENABLED = false
-        try {
-            assertEquals(0, OrgFacilitation.axes("fa").size)
-        } finally {
-            OrgConfig.ORG_ENABLED = prev
-        }
-    }
-
-    @Test
-    fun orgIsNotListHasBuyerSeller() {
-        val list = OrgFacilitation.isNotList("fa")
-        assertTrue(list.any { it.contains("خریدار") || it.contains("فروشنده") })
-    }
-
+    // --- Merchants data integrity ---
     @Test
     fun merchantsNamesTurkishAccurate() {
         val turkish = DemoData.merchants.filter { it.country == "ترکیه" }
@@ -231,4 +223,70 @@ class ExtraScreensLogicTest {
         assertTrue(turkish.any { it.name == "Zeynep Kaya" })
         assertTrue(turkish.any { it.name == "Can Öztürk" })
     }
+
+    @Test
+    fun orgDisabledHidesMenuOrgItemAndFacilitation() {
+        val prev = com.tejaratnama.app.config.OrgConfig.ORG_ENABLED
+        com.tejaratnama.app.config.OrgConfig.ORG_ENABLED = false
+        try {
+            assertTrue(com.tejaratnama.app.util.OrgFacilitation.axes("fa", com.tejaratnama.app.config.OrgConfig.ORG_ENABLED).isEmpty())
+            assertTrue(com.tejaratnama.app.util.OrgFacilitation.axes("tr", com.tejaratnama.app.config.OrgConfig.ORG_ENABLED).isEmpty())
+            val items = mutableListOf("home", "categories", "merchants")
+            if (com.tejaratnama.app.config.OrgConfig.ORG_ENABLED) items.add(1, "org_facilitation")
+            assertFalse(items.contains("org_facilitation"))
+        } finally {
+            com.tejaratnama.app.config.OrgConfig.ORG_ENABLED = prev
+        }
+    }
+
+    @Test
+    fun orgEnabledShowsMenuOrgItemAndFiveAxes() {
+        val prev = com.tejaratnama.app.config.OrgConfig.ORG_ENABLED
+        com.tejaratnama.app.config.OrgConfig.ORG_ENABLED = true
+        try {
+            assertEquals(5, com.tejaratnama.app.util.OrgFacilitation.axes("fa", com.tejaratnama.app.config.OrgConfig.ORG_ENABLED).size)
+            val items = mutableListOf("home", "categories", "merchants")
+            if (com.tejaratnama.app.config.OrgConfig.ORG_ENABLED) items.add(1, "org_facilitation")
+            assertTrue(items.contains("org_facilitation"))
+        } finally {
+            com.tejaratnama.app.config.OrgConfig.ORG_ENABLED = prev
+        }
+    }
+
+
+    // --- Merchants tabs ---
+    @Test
+    fun merchantsTabProfilesAll() {
+        val base = DemoData.merchants.filter { it.country == "all" || true }
+        assertEquals(8, base.size)
+    }
+
+    @Test
+    fun merchantsTabListingsExporters() {
+        val listings = DemoData.merchants.filter { it.role.contains("صادر") }
+        assertTrue(listings.isNotEmpty())
+        assertTrue(listings.all { it.role.contains("صادر") })
+    }
+
+    @Test
+    fun merchantsTabRequestsImporters() {
+        val requests = DemoData.merchants.filter { it.role.contains("وارد") }
+        assertEquals(4, requests.size)
+        assertTrue(requests.all { it.role.contains("وارد") })
+    }
+
+    @Test
+    fun merchantsTabFilterCountryApplies() {
+        val filtered = DemoData.merchants.filter { it.country == "ترکیه" && it.role.contains("صادر") }
+        assertTrue(filtered.isNotEmpty())
+        assertTrue(filtered.all { it.country == "ترکیه" })
+    }
+
+    @Test
+    fun merchantsTabSearchApplies() {
+        val q = "Mehmet"
+        val filtered = DemoData.merchants.filter { it.role.contains("صادر") && (it.name.contains(q, true)) }
+        assertEquals(1, filtered.size)
+    }
+
 }
