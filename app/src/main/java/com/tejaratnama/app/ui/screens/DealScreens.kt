@@ -40,6 +40,7 @@ import com.tejaratnama.app.ui.theme.Navy
 import com.tejaratnama.app.ui.theme.Purple
 import com.tejaratnama.app.ui.theme.PurpleLight
 import com.tejaratnama.app.util.TransactionStages
+import com.tejaratnama.app.util.HelpGuide
 import kotlinx.coroutines.launch
 import androidx.compose.ui.res.stringResource
 
@@ -247,17 +248,11 @@ fun HelpScreen(lang: String) {
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        Text(text = stringResource(R.string.help_title), fontWeight = FontWeight.Bold, fontSize = 20.sp, color = Navy)
-        Text(text = stringResource(R.string.help_intro), color = Muted, fontSize = 13.sp)
-        HelpLine(stringResource(R.string.help_step1))
-        HelpLine(stringResource(R.string.help_step2))
-        HelpLine(stringResource(R.string.help_step3))
-        HelpLine(stringResource(R.string.help_step4))
-        HelpLine(stringResource(R.string.help_step5))
-        HelpLine(stringResource(R.string.help_step6))
-        HelpLine(stringResource(R.string.help_step7))
-        Text(text = stringResource(R.string.help_install), color = Muted, fontSize = 12.sp)
-        Text(text = stringResource(R.string.help_demo_note), color = Muted, fontSize = 12.sp)
+        Text(text = HelpGuide.title(lang), fontWeight = FontWeight.Bold, fontSize = 20.sp, color = Navy)
+        Text(text = HelpGuide.intro(lang), color = Muted, fontSize = 13.sp)
+        HelpGuide.steps(lang).forEach { HelpLine(it) }
+        Text(text = HelpGuide.installNote(lang), color = Muted, fontSize = 12.sp)
+        Text(text = HelpGuide.demoNote(lang), color = Muted, fontSize = 12.sp)
         DemoBadge()
     }
 }
