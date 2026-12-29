@@ -1,1 +1,205 @@
-PLACEHOLDER_WILL_REPLACE
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TejaratNama</string>
+    <string name="title">تجارت‌نما</string>
+    <string name="demo_label">DEMO</string>
+    <string name="demo_data_notice">دادهٔ نمونه — DEMO</string>
+
+    <string name="nav_home">خانه</string>
+    <string name="nav_categories">دسته‌بندی‌ها</string>
+    <string name="nav_opportunities">فرصت‌های بازار</string>
+    <string name="nav_account">حساب</string>
+
+    <string name="home_title">خانه</string>
+    <string name="home_opportunities_title">فرصت‌های بازار</string>
+    <string name="home_products_title">کالاهای پربازدید</string>
+    <string name="view_all">مشاهده همه</string>
+
+    <string name="categories_title">دسته‌بندی‌ها</string>
+    <string name="products_title">فهرست کالاها</string>
+    <string name="product_detail_title">جزئیات کالا</string>
+
+    <string name="label_brand">برند</string>
+    <string name="label_model">مدل</string>
+    <string name="label_category">دسته‌بندی</string>
+    <string name="price_iran">قیمت ایران</string>
+    <string name="price_turkey">قیمت ترکیه</string>
+    <string name="price_difference">درصد اختلاف</string>
+    <string name="currency_toman">تومان</string>
+    <string name="currency_try">TRY</string>
+    <string name="in_stock">موجود</string>
+    <string name="out_of_stock">ناموجود</string>
+    <string name="converted_price">معادل تومانی</string>
+
+    <string name="opportunities_title">فرصت‌های بازار</string>
+    <string name="account_title">حساب</string>
+    <string name="language">زبان</string>
+    <string name="lang_fa">فارسی</string>
+    <string name="lang_tr">Türkçe</string>
+    <string name="demo_account_note">این نسخهٔ نمونه است و به API واقعی متصل نیست.</string>
+    <string name="no_data">داده‌ای موجود نیست</string>
+    <string name="higher_iran">ایران بالاتر</string>
+    <string name="higher_turkey">ترکیه بالاتر</string>
+    <string name="nav_deal">معامله</string>
+    <string name="help_title">راهنما</string>
+    <string name="help_menu">راهنما</string>
+
+    <string name="safe_deal_title">معامله امن</string>
+    <string name="safe_deal_intro">مرحله‌های معامله را گام‌به‌گام ببینید و با اطمینان پیگیری کنید.</string>
+    <string name="safe_deal_disclaimer">سازمان منطقه آزاد ماکو تسهیل‌گر و ناظر است، طرف معامله نیست و ضامن پرداخت از جیب خودش نیست.</string>
+
+    <string name="stage_1_title">۱. توافق</string>
+    <string name="stage_1_desc">خریدار و فروشنده بر سر کالا، تعداد، قیمت و شرایط تحویل به توافق می‌رسند.</string>
+    <string name="stage_2_title">۲. تضمین</string>
+    <string name="stage_2_desc">پرداخت در حساب تضمین قرار می‌گیرد تا هر دو طرف امنیت داشته باشند.</string>
+    <string name="stage_3_title">۳. ارسال و ترخیص</string>
+    <string name="stage_3_desc">کالا ارسال و تشریفات گمرکی و ترخیص انجام می‌شود.</string>
+    <string name="stage_4_title">۴. تحویل و بازرسی</string>
+    <string name="stage_4_desc">کالا تحویل می‌شود و کیفیت و تعداد بررسی می‌گردد.</string>
+    <string name="stage_5_title">۵. آزادسازی</string>
+    <string name="stage_5_desc">پس از تأیید، پرداخت به فروشنده آزاد می‌شود.</string>
+
+    <string name="deal_hub_title">معامله</string>
+    <string name="deal_register_title">ثبت معامله</string>
+    <string name="deal_track_title">پیگیری معامله</string>
+    <string name="deal_register_button">ثبت معامله جدید</string>
+    <string name="deal_track_button">پیگیری معاملات</string>
+
+    <string name="field_product_name">نام کالا</string>
+    <string name="field_quantity">تعداد</string>
+    <string name="field_price">قیمت</string>
+    <string name="field_origin">کشور مبدأ</string>
+    <string name="field_delivery">محل تحویل</string>
+    <string name="submit_deal">ثبت</string>
+    <string name="deal_saved">معامله ثبت شد (DEMO)</string>
+    <string name="no_deals">معامله‌ای ثبت نشده است</string>
+    <string name="advance_stage">مرحله بعد</string>
+    <string name="deal_stage_progress">مرحله %1$d از ۵</string>
+
+    <string name="status_agreement">توافق</string>
+    <string name="status_guarantee">تضمین</string>
+    <string name="status_shipment">ارسال و ترخیص</string>
+    <string name="status_delivery">تحویل و بازرسی</string>
+    <string name="status_release">آزادسازی</string>
+
+    <string name="help_intro">راهنمای سادهٔ استفاده از اپ تجارت‌نما</string>
+    <string name="help_step1">۱. کالای مورد نظر را در جست‌وجو وارد کنید یا از دسته‌بندی‌ها انتخاب کنید.</string>
+    <string name="help_step2">۲. روی کالا کلیک کنید تا صفحه کالا باز شود.</string>
+    <string name="help_step3">۳. قیمت ایران و ترکیه، قیمت معادل به تومان و اختلاف را ببینید.</string>
+    <string name="help_step4">۴. گروه فرصت و دلیل آن را در پایین صفحه بخوانید.</string>
+    <string name="help_step5">۵. هزینه‌های «محاسبه‌نشده» را صفر فرض نکنید.</string>
+    <string name="help_step6">۶. برای اطلاع از تغییر قیمت، هشدار ثبت کنید.</string>
+    <string name="help_step7">۷. اطلاعات با برچسب DEMO آزمایشی هستند.</string>
+    <string name="help_install">نصب اپ: در مرورگر آدرس را باز کنید و از منوی مرورگر گزینهٔ «Add to Home Screen» را بزنید. (معادل اندرویدی نصب اپ)</string>
+    <string name="help_demo_note">این نسخهٔ نمونه (DEMO) است و به API واقعی متصل نیست.</string>
+
+    <string name="deal_hub_intro">ثبت و پیگیری معاملهٔ امن</string>
+    <string name="safe_deal_view">مشاهدهٔ معامله امن</string>
+
+    <string name="org_title">تسهیل‌گری سازمان</string>
+    <string name="org_role">سازمان منطقه آزاد ماکو تسهیل‌گر و ناظر است، طرف معامله نیست و ضامن پرداخت از جیب خودش نیست.</string>
+    <string name="org_boundary_title">مرزبندی حقوقی: سازمان چه کاره هست و چه کاره نیست؟</string>
+    <string name="org_is_header">هست</string>
+    <string name="org_isnot_header">نیست</string>
+    <string name="wizard_title">ویزارد جستجو</string>
+    <string name="wizard_step">مرحله</string>
+    <string name="wizard_of">از</string>
+    <string name="wizard_product_type">نوع کالا</string>
+    <string name="wizard_prev">مرحله قبل</string>
+    <string name="wizard_next">مرحله بعد</string>
+    <string name="wizard_finish">نمایش نتایج</string>
+    <string name="wizard_results">نتایج جستجو</string>
+    <string name="wizard_restart">شروع دوباره</string>
+    <string name="dashboard_title">داشبورد مقایسه قیمت</string>
+    <string name="api_url_label">آدرس API</string>
+    <string name="save">ذخیره</string>
+    <string name="configure_api">پیکربندی API</string>
+    <string name="unknown_cost">هزینهٔ نامشخص</string>
+    <string name="not_calculated">محاسبه نشده</string>
+
+    <string name="menu_title">منو</string>
+    <string name="nav_merchants">اتصال تجار</string>
+    <string name="nav_safe_deal">معامله امن</string>
+    <string name="nav_wizard">ویزارد جستجو</string>
+    <string name="nav_dashboard">داشبورد قیمت</string>
+    <string name="nav_trust">امتیاز اعتماد</string>
+    <string name="nav_transit">مسیرهای ترانزیت</string>
+    <string name="nav_favorites">علاقه‌مندی‌ها</string>
+    <string name="nav_alerts">هشدارها</string>
+    <string name="nav_facilitation">تسهیل‌گری سازمان</string>
+
+    <string name="merchants_title">اتصال تجار ایران و ترکیه</string>
+    <string name="merchants_intro">DEMO: این بخش فقط بازرگانان ایران و ترکیه را به هم متصل می‌کند. همهٔ داده‌ها نمونه (DEMO) هستند.</string>
+    <string name="merchants_tab_profiles">پروفایل بازرگانان</string>
+    <string name="merchants_tab_listings">آگهی‌های فروش</string>
+    <string name="merchants_tab_requests">درخواست‌های خرید</string>
+    <string name="all_countries">همه کشورها</string>
+    <string name="country_iran">ایران</string>
+    <string name="country_turkey">ترکیه</string>
+    <string name="role">نقش</string>
+    <string name="goods">کالاها</string>
+    <string name="send_message">ارسال پیام</string>
+
+    <string name="transit_title">مسیرهای ترانزیتی ایران-ترکیه</string>
+    <string name="transit_intro">گذرگاه‌های رازی-خوی و بازرگان-ماکو با مبدأ، مقصد، طول و زمان تقریبی.</string>
+    <string name="transit_map_note">نقشه برداری ساده؛ در صورت دسترسی به کاشی اینترنتی می‌توان نقشه تعاملی اضافه کرد.</string>
+    <string name="origin">مبدأ</string>
+    <string name="destination">مقصد</string>
+    <string name="crossing">گذرگاه گمرکی</string>
+    <string name="distance">طول تقریبی</string>
+    <string name="duration">زمان تقریبی</string>
+    <string name="active_deals">معاملات فعال</string>
+    <string name="shipping_cost">هزینه حمل ثبت‌شده</string>
+
+    <string name="trust_title">امتیاز اعتماد تاجر</string>
+    <string name="trust_score_label">امتیاز اعتماد</string>
+    <string name="commitment">تعهد (۴۰٪)</string>
+    <string name="timeliness">زمان (۳۰٪)</string>
+    <string name="reviews">نظرات (۳۰٪)</string>
+    <string name="trust_formula">فرمول: 0.4*commitment + 0.3*timeliness + 0.3*review</string>
+    <string name="completed_deals">معاملات تکمیل‌شده</string>
+    <string name="released_guarantees">تضمین آزادشده</string>
+    <string name="total_shipments">کل ارسال</string>
+    <string name="delayed">تأخیر</string>
+    <string name="review_count">تعداد نظر</string>
+    <string name="reviews_title">نظرات</string>
+    <string name="no_reviews">نظری نیست.</string>
+
+    <string name="alerts_title">هشدارها</string>
+    <string name="set_alert">تنظیم هشدار</string>
+    <string name="alert_title_field">عنوان هشدار</string>
+    <string name="alert_threshold_field">آستانه</string>
+    <string name="alerts_list">فهرست هشدارها</string>
+    <string name="remove">حذف</string>
+    <string name="add">افزودن</string>
+
+    <string name="favorites_title">علاقه‌مندی‌ها</string>
+    <string name="favorite_item">کالا/مورد</string>
+
+    <string name="login_title">ورود</string>
+    <string name="email">ایمیل</string>
+    <string name="password">رمز عبور</string>
+    <string name="login_button">ورود</string>
+    <string name="login_success">ورود موفق (DEMO)</string>
+    <string name="login_error">ایمیل یا رمز عبور اشتباه است</string>
+    <string name="demo_account_hint">DEMO: admin@tejaratnama.com / admin123</string>
+
+    <string name="register_title">ثبت‌نام</string>
+    <string name="name">نام</string>
+    <string name="register_button">ثبت‌نام</string>
+    <string name="register_success">ثبت‌نام موفق (DEMO)</string>
+    <string name="register_error">اطلاعات نامعتبر است</string>
+    <string name="subscription_note">اشتراک ماهانه ۱۰٬۰۰۰ تومان</string>
+
+    <string name="opp_filter_all">همه</string>
+    <string name="opp_filter_buy_tr">فرصت بالقوه خرید از ترکیه</string>
+    <string name="opp_filter_buy_ir">فرصت بالقوه خرید از ایران</string>
+    <string name="opp_filter_low">اختلاف کم/فاقد جذابیت</string>
+    <string name="opp_filter_insufficient">اطلاعات ناکافی</string>
+
+    <string name="search">جست‌وجو</string>
+    <string name="deal_org_button">تسهیل‌گری سازمان</string>
+    <string name="deal_wizard_button">ویزارد جستجو</string>
+    <string name="deal_dashboard_button">داشبورد قیمت</string>
+
+</resources>
