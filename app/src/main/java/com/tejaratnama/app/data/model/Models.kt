@@ -57,3 +57,53 @@ data class Transaction(
     val status: TransactionStatus,
     val isDemo: Boolean = true
 )
+
+data class Merchant(
+    val id: Int,
+    val name: String,
+    val country: String,
+    val city: String,
+    val role: String,
+    val goods: String,
+    val description: String,
+    val isDemo: Boolean = true
+)
+
+data class TransitRoute(
+    val id: Int,
+    val name: String,
+    val origin: String,
+    val destination: String,
+    val crossing: String,
+    val distanceKm: String,
+    val duration: String,
+    val activeDeals: Int,
+    val shippingCost: String,
+    val isDemo: Boolean = true
+)
+
+data class TrustInfo(
+    val score: Int,
+    val commitment: Int,
+    val timeliness: Int,
+    val review: Int,
+    val completedDeals: Int,
+    val releasedGuarantees: Int,
+    val totalShipments: Int,
+    val delayedShipments: Int,
+    val reviewCount: Int,
+    val isDemo: Boolean = true
+)
+
+data class AlertItem(
+    val id: Long,
+    val title: String,
+    val threshold: String,
+    val isDemo: Boolean = true
+)
+
+data class FavoriteItem(
+    val id: Long,
+    val title: String,
+    val isDemo: Boolean = true
+)
