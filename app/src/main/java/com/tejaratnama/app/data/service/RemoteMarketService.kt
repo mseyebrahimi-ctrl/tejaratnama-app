@@ -13,23 +13,6 @@ class RemoteMarketService(private val context: Context) : MarketplaceService {
 
     private fun base(): String = ApiConfig.getBaseUrl(context)
 
-    private fun getArray(path: String): JSONArray? {
-        val url = base() + path
-        if (base().isBlank()) return null
-        return try {
-            val conn = URL(url).openConnection() as HttpURLConnection
-            conn.requestMethod = "GET"
-            conn.connectTimeout = 10000
-            conn.readTimeout = 10000
-            val code = conn.responseCode
-            if (code !in 200..299) return null
-            val text = conn.inputStream.bufferedReader().use { it.readText() }
-            JSONArray(text)
-        } catch (e: Exception) {
-            null
-        }
-    }
-
     private fun get(path: String): JSONObject? {
         val url = base() + path
         if (base().isBlank()) return null
@@ -42,6 +25,23 @@ class RemoteMarketService(private val context: Context) : MarketplaceService {
             if (code !in 200..299) return null
             val text = conn.inputStream.bufferedReader().use { it.readText() }
             JSONObject(text)
+        } catch (e: Exception) {
+            null
+        }
+    }
+
+    private fun getArray(path: String): JSONArray? {
+        val url = base() + path
+        if (base().isBlank()) return null
+        return try {
+            val conn = URL(url).openConnection() as HttpURLConnection
+            conn.requestMethod = "GET"
+            conn.connectTimeout = 10000
+            conn.readTimeout = 10000
+            val code = conn.responseCode
+            if (code !in 200..299) return null
+            val text = conn.inputStream.bufferedReader().use { it.readText() }
+            JSONArray(text)
         } catch (e: Exception) {
             null
         }
@@ -71,7 +71,7 @@ class RemoteMarketService(private val context: Context) : MarketplaceService {
                 nameTr = o.optString("name_tr", o.optString("nameTr", "")),
                 brand = o.optString("brand", ""),
                 categoryId = o.optInt("category_id", o.optInt("categoryId", 0)),
-                model = o.optString("model", null),
+                model = if (o.has("model") && !o.isNull("model")) o.optString("model") else null,
                 iranPrice = o.optDouble("iran_price", o.optDouble("iranPrice", 0.0)),
                 turkeyPrice = o.optDouble("turkey_price", o.optDouble("turkeyPrice", 0.0)),
                 inStock = o.optBoolean("in_stock", o.optBoolean("inStock", true)),
