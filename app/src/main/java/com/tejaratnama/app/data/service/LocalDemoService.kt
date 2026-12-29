@@ -39,7 +39,7 @@ class LocalDemoService(private val context: Context) : MarketplaceService {
                 nameTr = o.getString("nameTr"),
                 brand = o.getString("brand"),
                 categoryId = o.getInt("categoryId"),
-                model = o.optString("model", null),
+                model = if (o.has("model") && !o.isNull("model")) o.optString("model") else null,
                 iranPrice = o.getDouble("iranPrice"),
                 turkeyPrice = o.getDouble("turkeyPrice"),
                 inStock = o.optBoolean("inStock", true),
