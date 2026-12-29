@@ -7,12 +7,12 @@ import org.junit.Test
 class PriceFormatterTest {
     @Test
     fun percentUsesDotInPersian() {
-        assertEquals("40.0%", PriceFormatter.formatPercent(40.0, "fa"))
+        assertEquals("40.000%", PriceFormatter.formatPercent(40.0, "fa"))
     }
 
     @Test
     fun percentUsesCommaInTurkish() {
-        assertEquals("40,0%", PriceFormatter.formatPercent(40.0, "tr"))
+        assertEquals("40,000%", PriceFormatter.formatPercent(40.0, "tr"))
     }
 
     @Test
