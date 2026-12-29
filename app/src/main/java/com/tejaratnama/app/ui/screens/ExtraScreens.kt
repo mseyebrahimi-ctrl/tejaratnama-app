@@ -82,14 +82,26 @@ fun MenuScreen(lang: String, onNavigate: (String) -> Unit) {
 fun MerchantsScreen(lang: String) {
     var query by remember { mutableStateOf("") }
     var country by remember { mutableStateOf("all") }
-    val filtered = DemoData.merchants.filter { m ->
+    var tab by remember { mutableStateOf(0) }
+    val tabs = listOf(R.string.merchants_tab_profiles, R.string.merchants_tab_listings, R.string.merchants_tab_requests)
+    val base = DemoData.merchants.filter { m ->
         (country == "all" || m.country == country) &&
             (query.isBlank() || m.name.contains(query, true) || m.goods.contains(query, true) || m.city.contains(query, true))
+    }
+    val filtered = when (tab) {
+        1 -> base.filter { it.role.contains("صادر") || it.role.contains("export", true) }
+        2 -> base.filter { it.role.contains("وارد") || it.role.contains("import", true) }
+        else -> base
     }
     Column(modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Text(text = stringResource(R.string.merchants_title), fontWeight = FontWeight.Bold, fontSize = 20.sp, color = Navy)
         DemoBadge()
         Text(text = stringResource(R.string.merchants_intro), color = Muted, fontSize = 12.sp)
+        androidx.compose.material3.TabRow(selectedTabIndex = tab) {
+            tabs.forEachIndexed { i, t ->
+                androidx.compose.material3.Tab(selected = tab == i, onClick = { tab = i }, text = { Text(stringResource(t)) })
+            }
+        }
         OutlinedTextField(value = query, onValueChange = { query = it }, label = { Text(stringResource(R.string.search)) }, modifier = Modifier.fillMaxWidth())
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             FilterChip(selected = country == "all", onClick = { country = "all" }, label = { Text(stringResource(R.string.all_countries)) })
