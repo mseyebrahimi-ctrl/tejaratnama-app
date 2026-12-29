@@ -1,7 +1,26 @@
-.gradle/
-build/
+# Secrets / env
+.env
+.env.*
+*.env
+backend/.env
+frontend/.env.local
+frontend/.env.*
+
+# Local databases
+*.db
+*.db.bak
+*.sqlite
+*.sqlite3
+
+# Build outputs
 app/build/
-local.properties
-*.iml
-.idea/
+.gradle/
+.kotlin/
+frontend/out/
+frontend/.next/
+node_modules/
+
+# OS
 .DS_Store
+# Frontend build artifacts
+frontend/out/

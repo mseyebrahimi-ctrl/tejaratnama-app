@@ -1,6 +1,9 @@
 package com.tejaratnama.app.data.service
 
 import android.content.Context
+import android.content.SharedPreferences
+import androidx.security.crypto.EncryptedSharedPreferences
+import androidx.security.crypto.MasterKeys
 import com.tejaratnama.app.data.model.Transaction
 import com.tejaratnama.app.data.model.TransactionStatus
 import com.tejaratnama.app.data.repository.TransactionRepository
@@ -11,7 +14,18 @@ import org.json.JSONArray
 import org.json.JSONObject
 
 class LocalTransactionRepository(private val context: Context) : TransactionRepository {
-    private val prefs = context.getSharedPreferences("tejaratnama_transactions", Context.MODE_PRIVATE)
+    private val prefs: SharedPreferences = try {
+        val masterKeyAlias = MasterKeys.getOrCreate(MasterKeys.AES256_GCM_SPEC)
+        EncryptedSharedPreferences.create(
+            "tejaratnama_transactions",
+            masterKeyAlias,
+            context,
+            EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
+            EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
+        )
+    } catch (e: Exception) {
+        context.getSharedPreferences("tejaratnama_transactions", Context.MODE_PRIVATE)
+    }
     private val key = "transactions"
 
     override suspend fun all(): List<Transaction> = withContext(Dispatchers.IO) {
