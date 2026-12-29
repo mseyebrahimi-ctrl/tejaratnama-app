@@ -234,7 +234,16 @@ fun OpportunitiesScreen(
     lang: String
 ) {
     var opportunities by remember { mutableStateOf<List<MarketOpportunity>>(emptyList()) }
+    var filter by remember { mutableStateOf("all") }
     LaunchedEffect(Unit) { opportunities = repo.opportunities() }
+
+    val filtered = when (filter) {
+        "buy_tr" -> opportunities.filter { it.country.contains("ترکیه", true) || it.title(lang).contains("ترکیه") }
+        "buy_ir" -> opportunities.filter { it.country.contains("ایران", true) || it.title(lang).contains("ایران") }
+        "low" -> opportunities.filter { it.title(lang).contains("کم") || it.goods.contains("کم") }
+        "insufficient" -> opportunities.filter { it.goods.isBlank() }
+        else -> opportunities
+    }
 
     Column(
         modifier = Modifier
@@ -245,13 +254,34 @@ fun OpportunitiesScreen(
     ) {
         Text(text = stringResource(R.string.opportunities_title), fontWeight = FontWeight.Bold, fontSize = 20.sp, color = Navy)
         DemoBadge()
-        opportunities.forEach { opp ->
+        Row(horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.fillMaxWidth()) {
+            FilterChipSmall(label = stringResource(R.string.opp_filter_all), selected = filter == "all") { filter = "all" }
+            FilterChipSmall(label = stringResource(R.string.opp_filter_buy_tr), selected = filter == "buy_tr") { filter = "buy_tr" }
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.fillMaxWidth()) {
+            FilterChipSmall(label = stringResource(R.string.opp_filter_buy_ir), selected = filter == "buy_ir") { filter = "buy_ir" }
+            FilterChipSmall(label = stringResource(R.string.opp_filter_low), selected = filter == "low") { filter = "low" }
+            FilterChipSmall(label = stringResource(R.string.opp_filter_insufficient), selected = filter == "insufficient") { filter = "insufficient" }
+        }
+        filtered.forEach { opp ->
             OpportunityCard(opp, lang)
         }
-        if (opportunities.isEmpty()) {
+        if (filtered.isEmpty()) {
             Text(text = stringResource(R.string.no_data), color = Muted)
         }
     }
+}
+
+@Composable
+private fun FilterChipSmall(label: String, selected: Boolean, onClick: () -> Unit) {
+    androidx.compose.material3.Button(
+        onClick = onClick,
+        colors = androidx.compose.material3.ButtonDefaults.buttonColors(
+            containerColor = if (selected) Purple else PurpleLight,
+            contentColor = if (selected) androidx.compose.ui.graphics.Color.White else Purple
+        ),
+        shape = androidx.compose.foundation.shape.RoundedCornerShape(999.dp)
+    ) { Text(text = label, fontSize = 11.sp) }
 }
 
 @Composable
