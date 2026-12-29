@@ -8,6 +8,19 @@ android {
     namespace = "com.tejaratnama.app"
     compileSdk = 34
 
+    // Read release signing values from Gradle properties or environment variables.
+    // Secret values are never stored in the repository.
+    val releaseStoreFile = listOf("RELEASE_STORE_FILE", "STORE_FILE", "storeFile", "release.storeFile")
+        .firstNotNullOfOrNull { k -> System.getenv(k) ?: (project.findProperty(k) as? String) }
+    val releaseStorePassword = listOf("RELEASE_STORE_PASSWORD", "STORE_PASSWORD", "storePassword", "release.storePassword", "RELEASE_KEYSTORE_PASSWORD")
+        .firstNotNullOfOrNull { k -> System.getenv(k) ?: (project.findProperty(k) as? String) }
+    val releaseKeyAlias = listOf("RELEASE_KEY_ALIAS", "KEY_ALIAS", "keyAlias", "release.keyAlias")
+        .firstNotNullOfOrNull { k -> System.getenv(k) ?: (project.findProperty(k) as? String) }
+    val releaseKeyPassword = listOf("RELEASE_KEY_PASSWORD", "KEY_PASSWORD", "keyPassword", "release.keyPassword")
+        .firstNotNullOfOrNull { k -> System.getenv(k) ?: (project.findProperty(k) as? String) }
+    val releaseSigningReady = releaseStoreFile != null && releaseStorePassword != null &&
+        releaseKeyAlias != null && releaseKeyPassword != null
+
     defaultConfig {
         applicationId = "com.tejaratnama.app"
         minSdk = 24
@@ -17,10 +30,26 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    signingConfigs {
+        if (releaseSigningReady) {
+            create("release") {
+                storeFile = file(releaseStoreFile!!)
+                storePassword = releaseStorePassword!!
+                keyAlias = releaseKeyAlias!!
+                keyPassword = releaseKeyPassword!!
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("debug")
+            if (releaseSigningReady) {
+                signingConfig = signingConfigs.getByName("release")
+            } else {
+                signingConfig = signingConfigs.getByName("debug")
+                logger.warn("WARNING: Release signing credentials are not set. Using the debug key. This build is TEST-ONLY and is NOT ready for official release.")
+            }
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
