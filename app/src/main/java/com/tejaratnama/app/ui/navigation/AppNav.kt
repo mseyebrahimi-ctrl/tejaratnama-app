@@ -19,7 +19,6 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.tejaratnama.app.R
-import com.tejaratnama.app.config.OrgConfig
 import com.tejaratnama.app.data.repository.MarketRepository
 import com.tejaratnama.app.data.repository.TransactionRepository
 import com.tejaratnama.app.ui.components.HeritageBackground
@@ -30,7 +29,15 @@ import com.tejaratnama.app.ui.screens.DealHubScreen
 import com.tejaratnama.app.ui.screens.DealRegisterScreen
 import com.tejaratnama.app.ui.screens.DealTrackScreen
 import com.tejaratnama.app.ui.screens.HelpScreen
+import com.tejaratnama.app.ui.screens.AlertsScreen
+import com.tejaratnama.app.ui.screens.FavoritesScreen
 import com.tejaratnama.app.ui.screens.HomeScreen
+import com.tejaratnama.app.ui.screens.LoginScreen
+import com.tejaratnama.app.ui.screens.MenuScreen
+import com.tejaratnama.app.ui.screens.MerchantsScreen
+import com.tejaratnama.app.ui.screens.RegisterScreen
+import com.tejaratnama.app.ui.screens.TransitScreen
+import com.tejaratnama.app.ui.screens.TrustScreen
 import com.tejaratnama.app.ui.screens.OrgFacilitationScreen
 import com.tejaratnama.app.ui.screens.OpportunitiesScreen
 import com.tejaratnama.app.ui.screens.PriceDashboardScreen
@@ -57,7 +64,8 @@ fun AppRoot(
                     title = stringResource(R.string.title),
                     lang = lang,
                     onLanguageChange = onLanguageChange,
-                    onHelpClick = { navController.navigate("help") }
+                    onHelpClick = { navController.navigate("help") },
+                    onMenuClick = { navController.navigate("menu") }
                 )
             },
             bottomBar = {
@@ -125,7 +133,7 @@ fun AppRoot(
                 composable("safe_deal") {
                     SafeDealScreen(lang = lang)
                 }
-                if (OrgConfig.ORG_ENABLED) {
+                if (com.tejaratnama.app.config.OrgConfig.ORG_ENABLED) {
                     composable("org_facilitation") {
                         OrgFacilitationScreen(lang = lang)
                     }
@@ -139,6 +147,16 @@ fun AppRoot(
                 composable("help") {
                     HelpScreen(lang = lang)
                 }
+                composable("menu") {
+                    MenuScreen(lang = lang, onNavigate = { route -> navController.navigate(route) { launchSingleTop = true } })
+                }
+                composable("merchants") { MerchantsScreen(lang = lang) }
+                composable("transit") { TransitScreen(lang = lang) }
+                composable("trust") { TrustScreen(lang = lang) }
+                composable("alerts") { AlertsScreen(lang = lang) }
+                composable("favorites") { FavoritesScreen(lang = lang) }
+                composable("login") { LoginScreen(lang = lang, onLogin = {}) }
+                composable("register") { RegisterScreen(lang = lang) }
                 composable("account") {
                     AccountScreen(lang = lang, onLanguageChange = onLanguageChange)
                 }
