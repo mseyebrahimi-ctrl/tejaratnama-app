@@ -92,4 +92,27 @@
     <string name="deal_hub_intro">Güvenli işlem kaydı ve takibi</string>
     <string name="safe_deal_view">Güvenli işlemi görüntüle</string>
 
+    <string name="org_title">Kurum kolaylaştırması</string>
+    <string name="org_role">Maku Serbest Bölge Kurumu kolaylaştırıcı ve gözlemcidir, işlem tarafı değildir ve kendi cebinden ödeme garantörü değildir.</string>
+    <string name="org_boundary_title">Hukuki sınır: Kurum ne yapar, ne yapmaz?</string>
+    <string name="org_is_header">Yapar</string>
+    <string name="org_isnot_header">Yapmaz</string>
+    <string name="wizard_title">Arama sihirbazı</string>
+    <string name="wizard_step">Adım</string>
+    <string name="wizard_of">/</string>
+    <string name="wizard_product_type">Ürün türü</string>
+    <string name="wizard_prev">Önceki adım</string>
+    <string name="wizard_next">Sonraki adım</string>
+    <string name="wizard_finish">Sonuçları göster</string>
+    <string name="wizard_results">Arama sonuçları</string>
+    <string name="wizard_restart">Yeniden başla</string>
+    <string name="dashboard_title">Fiyat paneli</string>
+    <string name="api_url_label">API adresi</string>
+    <string name="save">Kaydet</string>
+    <string name="configure_api">API ayarla</string>
+    <string name="unknown_cost">Bilinmeyen maliyet</string>
+    <string name="not_calculated">Hesaplanmamış</string>
+    <string name="deal_org_button">Kurum kolaylaştırması</string>
+    <string name="deal_wizard_button">Arama sihirbazı</string>
+    <string name="deal_dashboard_button">Fiyat paneli</string>
 </resources>
