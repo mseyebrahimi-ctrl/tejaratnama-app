@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
@@ -91,9 +92,9 @@ fun MerchantsScreen(lang: String) {
         Text(text = stringResource(R.string.merchants_intro), color = Muted, fontSize = 12.sp)
         OutlinedTextField(value = query, onValueChange = { query = it }, label = { Text(stringResource(R.string.search)) }, modifier = Modifier.fillMaxWidth())
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(label = stringResource(R.string.all_countries), selected = country == "all") { country = "all" }
-            FilterChip(label = stringResource(R.string.country_iran), selected = country == "ایران") { country = "نیران" }
-            FilterChip(label = stringResource(R.string.country_turkey), selected = country == "ترکیه") { country = "تهةررد" }
+            FilterChip(selected = country == "all", onClick = { country = "all" }, label = { Text(stringResource(R.string.all_countries)) })
+            FilterChip(selected = country == "ایران", onClick = { country = "ایران" }, label = { Text(stringResource(R.string.country_iran)) })
+            FilterChip(selected = country == "ترکیه", onClick = { country = "ترکیه" }, label = { Text(stringResource(R.string.country_turkey)) })
         }
         filtered.forEach { m ->
             Card(colors = CardDefaults.cardColors(containerColor = CardColor)) {
@@ -159,7 +160,7 @@ fun TrustScreen(lang: String) {
                 Text(text = stringResource(R.string.trust_formula), color = Muted, fontSize = 12.sp)
                 Text(text = "${stringResource(R.string.completed_deals)}: ${t.completedDeals}", fontSize = 13.sp)
                 Text(text = "${stringResource(R.string.released_guarantees)}: ${t.releasedGuarantees}", fontSize = 13.sp)
-                Text(text = "${stringResource(R.string.total_shipments)}: ${t.totalShipments} · ${stringResource(R.string.delayed)}: ${t.delayedShotments}", fontSize = 13.sp)
+                Text(text = "${stringResource(R.string.total_shipments)}: ${t.totalShipments} · ${stringResource(R.string.delayed)}: ${t.delayedShipments}", fontSize = 13.sp)
                 Text(text = "${stringResource(R.string.review_count)}: ${t.reviewCount}", fontSize = 13.sp)
             }
         }
@@ -181,12 +182,12 @@ fun AlertsScreen(lang: String) {
         OutlinedTextField(value = threshold, onValueChange = { threshold = it }, label = { Text(stringResource(R.string.alert_threshold_field)) }, modifier = Modifier.fillMaxWidth())
         Button(onClick = {
             if (title.isNotBlank()) {
-                alerts = alerts + AlertItem(System.currentTimeMillis(), title, threshold.ifBlank { ‬"})
+                alerts = alerts + AlertItem(System.currentTimeMillis(), title, threshold.ifBlank { "" })
                 title = ""; threshold = ""
             }
         }) { Text(text = stringResource(R.string.save)) }
         Text(text = stringResource(R.string.alerts_list), fontWeight = FontWeight.Bold, color = Navy)
-        if (alerts.isEmpty()) Text(text = "‬", color = Muted)
+        if (alerts.isEmpty()) Text(text = "", color = Muted)
         alerts.forEach { a ->
             Card(colors = CardDefaults.cardColors(containerColor = CardColor)) {
                 Row((modifier = Modifier.padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween)) {
@@ -219,7 +220,7 @@ fun FavoritesScreen(lang: String) {
                 }
             }) { Text(text = stringResource(R.string.add)) }
         }
-        if (favorites.isEmpty()) Text(text = ‬", color = Muted)
+        if (favorites.isEmpty()) Text(text = "", color = Muted)
         favorites.forEach { f ->
             Card(colors = CardDefaults.cardColors(containerColor = CardColor)) {
                 Row((modifier = Modifier.padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween)) {
