@@ -3,17 +3,14 @@ package com.tejaratnama.app.ui.screens
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -37,6 +34,7 @@ import com.tejaratnama.app.ui.theme.Muted
 import com.tejaratnama.app.ui.theme.Navy
 import com.tejaratnama.app.ui.theme.Purple
 import com.tejaratnama.app.ui.theme.PurpleLight
+import com.tejaratnama.app.ui.theme.Turquoise
 import com.tejaratnama.app.util.PriceFormatter
 import com.tejaratnama.app.util.SearchWizard
 import com.tejaratnama.app.util.SearchWizardSelection
@@ -48,7 +46,6 @@ fun SearchWizardScreen(repo: MarketRepository, lang: String) {
     var selection by remember { mutableStateOf(SearchWizardSelection()) }
     var products by remember { mutableStateOf<List<Product>>(emptyList()) }
     var categories by remember { mutableStateOf<List<com.tejaratnama.app.data.model.Category>>(emptyList()) }
-    var loading by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf<String?>(null) }
     var results by remember { mutableStateOf<List<Product>?>(null) }
 
@@ -73,22 +70,10 @@ fun SearchWizardScreen(repo: MarketRepository, lang: String) {
 
             when (step) {
                 0 -> {
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        CountryChip("IR", selection.origin == "IR") { selection = selection.copy(origin = "IR") }
-                        CountryChip("TR", selection.origin == "TR") { selection = selection.copy(origin = "TR") }
-                    }
-                }
-                1 -> {
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        CountryChip("IR", selection.destination == "IR") { selection = selection.copy(destination = "IR") }
-                        CountryChip("TR", selection.destination == "TR") { selection = selection.copy(destination = "TR") }
-                    }
-                }
-                2 -> {
                     categories.forEach { c ->
                         Card(
                             modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
-                            colors = CardDefaults.cardColors(containerColor = if (selection.categoryId == c.id) com.tejaratnama.app.ui.theme.Turquoise.copy(alpha = 0.2f) else CardColor)
+                            colors = CardDefaults.cardColors(containerColor = if (selection.categoryId == c.id) Turquoise.copy(alpha = 0.2f) else CardColor)
                         ) {
                             TextButton(onClick = { selection = selection.copy(categoryId = c.id) }) {
                                 Text(text = c.name(lang))
@@ -96,17 +81,44 @@ fun SearchWizardScreen(repo: MarketRepository, lang: String) {
                         }
                     }
                 }
-                3 -> {
+                4 -> {
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        MarketChip("IR", selection.market == "IR") { selection = selection.copy(market = "IR") }
+                        MarketChip("TR", selection.market == "TR") { selection = selection.copy(market = "TR") }
+                    }
+                }
+                else -> {
+                    val value = when (step) {
+                        1 -> selection.productType
+                        2 -> selection.brand
+                        3 -> selection.spec
+                        5 -> selection.purchaseType
+                        6 -> selection.consumption
+                        7 -> selection.quantity
+                        8 -> selection.budget
+                        else -> ""
+                    }
                     OutlinedTextField(
-                        value = selection.productType,
-                        onValueChange = { selection = selection.copy(productType = it) },
-                        label = { Text(stringResource(R.string.wizard_product_type)) },
+                        value = value,
+                        onValueChange = { v ->
+                            selection = when (step) {
+                                1 -> selection.copy(productType = v)
+                                2 -> selection.copy(brand = v)
+                                3 -> selection.copy(spec = v)
+                                5 -> selection.copy(purchaseType = v)
+                                6 -> selection.copy(consumption = v)
+                                7 -> selection.copy(quantity = v)
+                                8 -> selection.copy(budget = v)
+                                else -> selection
+                            }
+                        },
+                        label = { Text(SearchWizard.stepTitle(lang, step)) },
                         modifier = Modifier.fillMaxWidth()
                     )
                 }
             }
 
-            error?.let { Text(text = it, color = com.tejaratnama.app.ui.theme.Muted) }
+            error?.let { Text(text = it, color = Muted) }
 
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 if (step > 0) {
@@ -141,12 +153,12 @@ fun SearchWizardScreen(repo: MarketRepository, lang: String) {
 }
 
 @Composable
-private fun CountryChip(code: String, selected: Boolean, onClick: () -> Unit) {
+private fun MarketChip(code: String, selected: Boolean, onClick: () -> Unit) {
     androidx.compose.material3.Button(
         onClick = onClick,
         colors = androidx.compose.material3.ButtonDefaults.buttonColors(
-            containerColor = if (selected) com.tejaratnama.app.ui.theme.Purple else com.tejaratnama.app.ui.theme.PurpleLight,
-            contentColor = if (selected) androidx.compose.ui.graphics.Color.White else com.tejaratnama.app.ui.theme.Purple
+            containerColor = if (selected) Purple else PurpleLight,
+            contentColor = if (selected) androidx.compose.ui.graphics.Color.White else Purple
         ),
         shape = androidx.compose.foundation.shape.RoundedCornerShape(999.dp)
     ) { Text(text = code) }
