@@ -83,10 +83,14 @@
     <string name="status_release">Serbest bırakma</string>
 
     <string name="help_intro">TejaratNama uygulaması için basit kullanım rehberi</string>
-    <string name="help_step1">1. Alt çubuktan Ana sayfa, Kategoriler, Fırsatlar, İşlem ve Hesap arasında geçiş yapın.</string>
-    <string name="help_step2">2. Kategorilerde ürünleri görün ve İran ile Türkiye fiyatlarını karşılaştırın.</string>
-    <string name="help_step3">3. İşlem bölümünde güvenli işlemi okuyun ve işleminizi kaydedip takip edin.</string>
-    <string name="help_step4">4. Dili üst çubuktan veya hesaptan değiştirin. Sayılar Latin rakamlarıyla yazılır.</string>
+    <string name="help_step1">1. Aramaya istediğiniz ürünü yazın veya kategorilerden seçin.</string>
+    <string name="help_step2">2. Ürüne tıklayın, ürün sayfası açılsın.</string>
+    <string name="help_step3">3. İran ve Türkiye fiyatlarını, tomuna çevrilmiş fiyatı ve farkı görün.</string>
+    <string name="help_step4">4. Sayfanın altındaki fırsat grubunu ve nedenini okuyun.</string>
+    <string name="help_step5">5. "Hesaplanmamış" maliyetleri sıfır varsaymayın.</string>
+    <string name="help_step6">6. Fiyat değişikliğinden haberdar olmak için uyarı kaydedin.</string>
+    <string name="help_step7">7. DEMO etiketli bilgiler deneme amaçlıdır.</string>
+    <string name="help_install">Uygulamayı yükle: Tarayıcıda adresi açın ve tarayıcı menüsünden "Ana ekrana ekle" seçeneğine basın. (Android eşdeğeri)</string>
     <string name="help_demo_note">Bu sürüm örnek veri (DEMO) kullanır ve gerçek API\'ye bağlı değildir.</string>
 
     <string name="deal_hub_intro">Güvenli işlem kaydı ve takibi</string>
@@ -106,35 +110,36 @@
     <string name="wizard_finish">Sonuçları göster</string>
     <string name="wizard_results">Arama sonuçları</string>
     <string name="wizard_restart">Yeniden başla</string>
-    <string name="dashboard_title">Fiyat paneli</string>
+    <string name="dashboard_title">Fiyat karşılaştırma panosu</string>
     <string name="api_url_label">API adresi</string>
     <string name="save">Kaydet</string>
-    <string name="configure_api">API ayarla</string>
+    <string name="configure_api">API yapılandır</string>
     <string name="unknown_cost">Bilinmeyen maliyet</string>
-    <string name="not_calculated">Hesaplanmamış</string>
-    <string name="deal_org_button">Kurum kolaylaştırması</string>
-    <string name="deal_wizard_button">Arama sihirbazı</string>
-    <string name="deal_dashboard_button">Fiyat paneli</string>
+    <string name="not_calculated">Hesaplanmadı</string>
 
     <string name="menu_title">Menü</string>
-    <string name="nav_merchants">Tüccarlar</string>
-    <string name="nav_facilitation">Kurum Kolaylaştırması</string>
-    <string name="nav_safe_deal">Güvenli Ticaret</string>
-    <string name="nav_wizard">Arama Sihirbazı</string>
-    <string name="nav_dashboard">Fiyat Paneli</string>
-    <string name="nav_trust">Güven Puanı</string>
-    <string name="nav_transit">Transit Yollar</string>
+    <string name="nav_merchants">Tüccar bağlantısı</string>
+    <string name="nav_safe_deal">Güvenli işlem</string>
+    <string name="nav_wizard">Arama sihirbazı</string>
+    <string name="nav_dashboard">Fiyat panosu</string>
+    <string name="nav_trust">Güven puanı</string>
+    <string name="nav_transit">Transit yollar</string>
     <string name="nav_favorites">Favoriler</string>
     <string name="nav_alerts">Uyarılar</string>
-    <string name="merchants_title">İran ve Türkiye Tüccar Bağlantısı</string>
-    <string name="merchants_intro">Bu bölüm yalnızca İran ve Türkiye tüccarlarını bağlar. Tüm veriler örnek (DEMO).</string>
-    <string name="search">Ara</string>
+    <string name="nav_facilitation">Kurum kolaylaştırması</string>
+
+    <string name="merchants_title">İran ve Türkiye tüccar bağlantısı</string>
+    <string name="merchants_intro">DEMO: Bu bölüm yalnızca İran ve Türkiye tüccarlarını birbirine bağlar. Tüm veriler örnek (DEMO) veridir.</string>
+    <string name="merchants_tab_profiles">Tüccar profilleri</string>
+    <string name="merchants_tab_listings">Satış ilanları</string>
+    <string name="merchants_tab_requests">Alım talepleri</string>
     <string name="all_countries">Tüm ülkeler</string>
     <string name="country_iran">İran</string>
     <string name="country_turkey">Türkiye</string>
     <string name="role">Rol</string>
     <string name="goods">Ürünler</string>
     <string name="send_message">Mesaj gönder</string>
+
     <string name="transit_title">İran-Türkiye Transit Yolları</string>
     <string name="transit_intro">Razı-Hoy ve Bazargan-Maku geçişleri.</string>
     <string name="transit_map_note">Basit haritalama.</string>
@@ -145,6 +150,7 @@
     <string name="duration">Yaklaşık süre</string>
     <string name="active_deals">Aktif işlemler</string>
     <string name="shipping_cost">Kayıtlı nakliye maliyeti</string>
+
     <string name="trust_title">Tüccar Güven Puanı</string>
     <string name="trust_score_label">Güven puanı</string>
     <string name="commitment">Taahhüt (40%)</string>
@@ -158,6 +164,7 @@
     <string name="review_count">Yorum sayısı</string>
     <string name="reviews_title">Yorumlar</string>
     <string name="no_reviews">Yorum yok.</string>
+
     <string name="alerts_title">Uyarılar</string>
     <string name="set_alert">Uyarı ayarla</string>
     <string name="alert_title_field">Uyarı başlığı</string>
@@ -165,8 +172,10 @@
     <string name="alerts_list">Uyarı listesi</string>
     <string name="remove">Kaldır</string>
     <string name="add">Ekle</string>
+
     <string name="favorites_title">Favoriler</string>
     <string name="favorite_item">Ürün/öğe</string>
+
     <string name="login_title">Giriş</string>
     <string name="email">E-posta</string>
     <string name="password">Şifre</string>
@@ -174,12 +183,14 @@
     <string name="login_success">Giriş başarılı (DEMO)</string>
     <string name="login_error">E-posta veya şifre hatalı</string>
     <string name="demo_account_hint">DEMO: admin@tejaratnama.com / admin123</string>
+
     <string name="register_title">Kayıt ol</string>
     <string name="name">Ad</string>
     <string name="register_button">Kayıt ol</string>
     <string name="register_success">Kayıt başarılı (DEMO)</string>
     <string name="register_error">Bilgiler geçersiz</string>
     <string name="subscription_note">Aylık abonelik 10.000 Toman</string>
+
     <string name="opp_filter_all">Tümü</string>
     <string name="opp_filter_buy_tr">Türkiye\'den alım fırsatı</string>
     <string name="opp_filter_buy_ir">İran\'dan alım fırsatı</string>
