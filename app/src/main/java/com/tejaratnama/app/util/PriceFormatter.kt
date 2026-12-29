@@ -20,9 +20,10 @@ object PriceFormatter {
         return ((iranPrice - turkeyInToman) / turkeyInToman) * 100.0
     }
 
-    fun formatPercent(value: Double, lang: String): String {
+    fun formatPercent(value: Double, lang: String, decimals: Int = 3): String {
         val separator = if (lang == "fa") '.' else ','
-        val number = String.format(Locale.US, "%.1f", value).replace('.', separator)
+        val fmt = "%." + decimals + "f"
+        val number = String.format(Locale.US, fmt, value).replace('.', separator)
         return "$number%"
     }
 }
