@@ -115,4 +115,82 @@
     <string name="deal_org_button">تسهیل‌گری سازمان</string>
     <string name="deal_wizard_button">ویزارد جستجو</string>
     <string name="deal_dashboard_button">داشبورد قیمت</string>
+
+    <string name="menu_title">منو</string>
+    <string name="nav_merchants">تجار</string>
+    <string name="nav_facilitation">تسهیل‌گری سازمان</string>
+    <string name="nav_safe_deal">معامله امن</string>
+    <string name="nav_wizard">ویزارد جستجو</string>
+    <string name="nav_dashboard">داشبورد قیمت</string>
+    <string name="nav_trust">امتیاز اعتماد</string>
+    <string name="nav_transit">مسیرهای ترانزیت</string>
+    <string name="nav_favorites">علاقه‌مندی‌ها</string>
+    <string name="nav_alerts">هشدارها</string>
+
+    <string name="merchants_title">اتصال تجار ایران و ترکیه</string>
+    <string name="merchants_intro">این بخش فقط بازرگانان ایران و ترکیه را به هم متصل می‌کند. همه داده‌ها نمونه (DEMO) هستند.</string>
+    <string name="search">جست‌وجو</string>
+    <string name="all_countries">همه کشورها</string>
+    <string name="country_iran">ایران</string>
+    <string name="country_turkey">ترکیه</string>
+    <string name="role">نقش</string>
+    <string name="goods">کالاها</string>
+    <string name="send_message">ارسال پیام</string>
+
+    <string name="transit_title">مسیرهای ترانزیتی ایران-ترکیه</string>
+    <string name="transit_intro">گذرگاه‌های رازی-خوی و بازرگان-ماکو با مبدأ، مقصد، طول و زمان تقریبی.</string>
+    <string name="transit_map_note">نقشه برداری ساده؛ در صورت دسترسی به کاشی اینترنتی می‌توان نقشه تعاملی اضافه کرد.</string>
+    <string name="origin">مبدأ</string>
+    <string name="destination">مقصد</string>
+    <string name="crossing">گذرگاه گمرکی</string>
+    <string name="distance">طول تقریبی</string>
+    <string name="duration">زمان تقریبی</string>
+    <string name="active_deals">معاملات فعال</string>
+    <string name="shipping_cost">هزینه حمل ثبت‌شده</string>
+
+    <string name="trust_title">امتیاز اعتماد تاجر</string>
+    <string name="trust_score_label">امتیاز اعتماد</string>
+    <string name="commitment">تعهد (۴۰٪)</string>
+    <string name="timeliness">زمان (۳۰٪)</string>
+    <string name="reviews">نظرات (۳۰٪)</string>
+    <string name="trust_formula">فرمول: 0.4*commitment + 0.3*timeliness + 0.3*review</string>
+    <string name="completed_deals">معاملات تکمیل‌شده</string>
+    <string name="released_guarantees">تضمین آزادشده</string>
+    <string name="total_shipments">کل ارسال</string>
+    <string name="delayed">تأخیر</string>
+    <string name="review_count">تعداد نظر</string>
+    <string name="reviews_title">نظرات</string>
+    <string name="no_reviews">نظری نیست.</string>
+
+    <string name="alerts_title">هشدارها</string>
+    <string name="set_alert">تنظیم هشدار</string>
+    <string name="alert_title_field">عنوان هشدار</string>
+    <string name="alert_threshold_field">آستانه</string>
+    <string name="alerts_list">فهرست هشدارها</string>
+    <string name="remove">حذف</string>
+    <string name="add">افزودن</string>
+
+    <string name="favorites_title">علاقه‌مندی‌ها</string>
+    <string name="favorite_item">کالا/مورد</string>
+
+    <string name="login_title">ورود</string>
+    <string name="email">ایمیل</string>
+    <string name="password">رمز عبور</string>
+    <string name="login_button">ورود</string>
+    <string name="login_success">ورود موفق (DEMO)</string>
+    <string name="login_error">ایمیل یا رمز عبور اشتباه است</string>
+    <string name="demo_account_hint">DEMO: admin@tejaratnama.com / admin123</string>
+
+    <string name="register_title">ثبت‌نام</string>
+    <string name="name">نام</string>
+    <string name="register_button">ثبت‌نام</string>
+    <string name="register_success">ثبت‌نام موفق (DEMO)</string>
+    <string name="register_error">اطلاعات نامعتبر است</string>
+    <string name="subscription_note">اشتراک ماهانه ۱۰٬۰۰۰ تومان</string>
+
+    <string name="opp_filter_all">همه</string>
+    <string name="opp_filter_buy_tr">فرصت بالقوه خرید از ترکیه</string>
+    <string name="opp_filter_buy_ir">فرصت بالقوه خرید از ایران</string>
+    <string name="opp_filter_low">اختلاف کم/فاقد جذابیت</string>
+    <string name="opp_filter_insufficient">اطلاعات ناکافی</string>
 </resources>
