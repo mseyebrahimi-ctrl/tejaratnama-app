@@ -212,7 +212,7 @@ fun FavoritesScreen(lang: String) {
         Text(text = stringResource(R.string.favorites_title), fontWeight = FontWeight.Bold, fontSize = 20.sp, color = Navy)
         DemoBadge()
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            OutlinedTextField(value = input, onValueChange = { input = it }, label = { Text(stringResource(R.string.favorite_item)) }, modifier = Modifier.weight(1))
+            OutlinedTextField(value = input, onValueChange = { input = it }, label = { Text(stringResource(R.string.favorite_item)) }, modifier = Modifier.weight(1f))
             Button(onClick = {
                 if (input.isNotBlank()) {
                     favorites = favorites + FavoriteItem(System.currentTimeMillis(), input)
@@ -236,7 +236,7 @@ fun FavoritesScreen(lang: String) {
 fun LoginScreen(lang: String, onLogin: (Boolean) -> Unit) {
     var email by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
-    var message by remember { mutableStateOf<String?>(null) }
+    var messageRes by remember { mutableStateOf<Int?>(null) }
     Column(modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Text(text = stringResource(R.string.login_title), fontWeight = FontWeight.Bold, fontSize = 20.sp, color = Navy)
         DemoBadge()
@@ -244,14 +244,14 @@ fun LoginScreen(lang: String, onLogin: (Boolean) -> Unit) {
         OutlinedTextField(value = password, onValueChange = { password = it }, label = { Text(stringResource(R.string.password)) }, modifier = Modifier.fillMaxWidth())
         Button(onClick = {
             if (email == "admin@tejaratnama.com" && password == "admin123") {
-                message = stringResource(R.string.login_success)
+                messageRes = R.string.login_success
                 onLogin(true)
             } else {
-                message = stringResource(R.string.login_error)
+                messageRes = R.string.login_error
                 onLogin(false)
             }
         }) { Text(text = stringResource(R.string.login_button)) }
-        message?.let { Text(text = it, color = Muted) }
+        messageRes?.let { Text(text = stringResource(it), color = Muted) }
         Text(text = stringResource(R.string.demo_account_hint), color = Muted, fontSize = 12.sp)
     }
 }
@@ -261,7 +261,7 @@ fun RegisterScreen(lang: String) {
     var name by remember { mutableStateOf("") }
     var email by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
-    var message by remember { mutableStateOf<String?>(null) }
+    var messageRes by remember { mutableStateOf<Int?>(null) }
     Column(modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Text(text = stringResource(R.string.register_title), fontWeight = FontWeight.Bold, fontSize = 20.sp, color = Navy)
         DemoBadge()
@@ -269,9 +269,9 @@ fun RegisterScreen(lang: String) {
         OutlinedTextField(value = email, onValueChange = { email = it }, label = { Text(stringResource(R.string.email)) }, modifier = Modifier.fillMaxWidth())
         OutlinedTextField(value = password, onValueChange = { password = it }, label = { Text(stringResource(R.string.password)) }, modifier = Modifier.fillMaxWidth())
         Button(onClick = {
-            message = if (name.isNotBlank() && email.contains("@") && password.length >= 4) stringResource(R.string.register_success) else stringResource(R.string.register_error)
+            messageRes = if (name.isNotBlank() && email.contains("@") && password.length >= 4) R.string.register_success else R.string.register_error
         }) { Text(text = stringResource(R.string.register_button)) }
-        message?.let { Text(text = it, color = Muted) }
+        messageRes?.let { Text(text = stringResource(it), color = Muted) }
         Text(text = stringResource(R.string.subscription_note), color = Muted, fontSize = 12.sp)
     }
 }
