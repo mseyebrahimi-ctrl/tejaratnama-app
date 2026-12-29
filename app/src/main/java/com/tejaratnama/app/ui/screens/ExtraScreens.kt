@@ -190,7 +190,7 @@ fun AlertsScreen(lang: String) {
         if (alerts.isEmpty()) Text(text = "", color = Muted)
         alerts.forEach { a ->
             Card(colors = CardDefaults.cardColors(containerColor = CardColor)) {
-                Row((modifier = Modifier.padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween)) {
+                Row(modifier = Modifier.padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween) {
                     Column {
                         Text(text = a.title, fontWeight = FontWeight.SemiBold)
                         Text(text = a.threshold, color = Muted, fontSize = 12.sp)
@@ -223,7 +223,7 @@ fun FavoritesScreen(lang: String) {
         if (favorites.isEmpty()) Text(text = "", color = Muted)
         favorites.forEach { f ->
             Card(colors = CardDefaults.cardColors(containerColor = CardColor)) {
-                Row((modifier = Modifier.padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween)) {
+                Row(modifier = Modifier.padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween) {
                     Text(text = f.title, fontWeight = FontWeight.SemiBold)
                     TextButton(onClick = { favorites = favorites.filter { it.id != f.id } }) { Text(text = stringResource(R.string.remove), color = Purple) }
                 }
