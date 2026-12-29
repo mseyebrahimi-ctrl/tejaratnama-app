@@ -19,6 +19,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.tejaratnama.app.R
+import com.tejaratnama.app.config.OrgConfig
 import com.tejaratnama.app.data.repository.MarketRepository
 import com.tejaratnama.app.data.repository.TransactionRepository
 import com.tejaratnama.app.ui.components.HeritageBackground
@@ -30,10 +31,13 @@ import com.tejaratnama.app.ui.screens.DealRegisterScreen
 import com.tejaratnama.app.ui.screens.DealTrackScreen
 import com.tejaratnama.app.ui.screens.HelpScreen
 import com.tejaratnama.app.ui.screens.HomeScreen
+import com.tejaratnama.app.ui.screens.OrgFacilitationScreen
 import com.tejaratnama.app.ui.screens.OpportunitiesScreen
+import com.tejaratnama.app.ui.screens.PriceDashboardScreen
 import com.tejaratnama.app.ui.screens.ProductDetailScreen
 import com.tejaratnama.app.ui.screens.ProductsScreen
 import com.tejaratnama.app.ui.screens.SafeDealScreen
+import com.tejaratnama.app.ui.screens.SearchWizardScreen
 
 @Composable
 fun AppRoot(
@@ -106,7 +110,10 @@ fun AppRoot(
                         lang = lang,
                         onRegister = { navController.navigate("deal_register") },
                         onTrack = { navController.navigate("deal_track") },
-                        onSafeDeal = { navController.navigate("safe_deal") }
+                        onSafeDeal = { navController.navigate("safe_deal") },
+                        onOrg = { navController.navigate("org_facilitation") },
+                        onWizard = { navController.navigate("search_wizard") },
+                        onDashboard = { navController.navigate("price_dashboard") }
                     )
                 }
                 composable("deal_register") {
@@ -117,6 +124,17 @@ fun AppRoot(
                 }
                 composable("safe_deal") {
                     SafeDealScreen(lang = lang)
+                }
+                if (OrgConfig.ORG_ENABLED) {
+                    composable("org_facilitation") {
+                        OrgFacilitationScreen(lang = lang)
+                    }
+                }
+                composable("search_wizard") {
+                    SearchWizardScreen(repo = repo, lang = lang)
+                }
+                composable("price_dashboard") {
+                    PriceDashboardScreen(repo = repo, lang = lang)
                 }
                 composable("help") {
                     HelpScreen(lang = lang)
