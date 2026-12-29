@@ -1,1 +1,153 @@
-cGFja2FnZSBjb20udGVqYXJhdG5hbWEuYXBwLnVpLnNjcmVlbnMKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi52ZXJ0aWNhbFNjcm9sbAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNpcmN1bGFyUHJvZ3Jlc3NJbmRpY2F0b3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkxhdW5jaGVkRWZmZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9ydCBjb20udGVqYXJhdG5hbWEuYXBwLlIKaW1wb3J0IGNvbS50ZWphcmF0bmFtYS5hcHAuZGF0YS5tb2RlbC5Qcm9kdWN0CmltcG9ydCBjb20udGVqYXJhdG5hbWEuYXBwLmRhdGEucmVwb3NpdG9yeS5NYXJrZXRSZXBvc2l0b3J5CmltcG9ydCBjb20udGVqYXJhdG5hbWEuYXBwLnVpLmNvbXBvbmVudHMuRGVtb0JhZGdlCmltcG9ydCBjb20udGVqYXJhdG5hbWEuYXBwLnVpLnRoZW1lLkNhcmQgYXMgQ2FyZENvbG9yCmltcG9ydCBjb20udGVqYXJhdG5hbWEuYXBwLnVpLnRoZW1lLk11dGVkCmltcG9ydCBjb20udGVqYXJhdG5hbWEuYXBwLnVpLnRoZW1lLk5hdnkKaW1wb3J0IGNvbS50ZWphcmF0bmFtYS5hcHAudWkudGhlbWUuUHVycGxlCmltcG9ydCBjb20udGVqYXJhdG5hbWEuYXBwLnVpLnRoZW1lLlB1cnBsZUxpZ2h0CmltcG9ydCBjb20udGVqYXJhdG5hbWEuYXBwLnV0aWwuUHJpY2VGb3JtYXR0ZXIKaW1wb3J0IGNvbS50ZWphcmF0bmFtYS5hcHAudXRpbC5TZWFyY2hXaXphcmQKaW1wb3J0IGNvbS50ZWphcmF0bmFtYS5hcHAudXRpbC5TZWFyY2hXaXphcmRTZWxlY3Rpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCgpAQ29tcG9zYWJsZQpmdW4gU2VhcmNoV2l6YXJkU2NyZWVuKHJlcG86IE1hcmtldFJlcG9zaXRvcnksIGxhbmc6IFN0cmluZykgewogICAgdmFyIHN0ZXAgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZigwKSB9CiAgICB2YXIgc2VsZWN0aW9uIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoU2VhcmNoV2l6YXJkU2VsZWN0aW9uKCkpIH0KICAgIHZhciBwcm9kdWN0cyBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPExpc3Q8UHJvZHVjdD4+KGVtcHR5TGlzdCgpKSB9CiAgICB2YXIgY2F0ZWdvcmllcyBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPExpc3Q8Y29tLnRlamFyYXRuYW1hLmFwcC5kYXRhLm1vZGVsLkNhdGVnb3J5Pj4oZW1wdHlMaXN0KCkpIH0KICAgIHZhciBsb2FkaW5nIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhciBlcnJvciBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpIH0KICAgIHZhciByZXN1bHRzIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Y8TGlzdDxQcm9kdWN0Pj8+KG51bGwpIH0KCiAgICBMYXVuY2hlZEVmZmVjdChVbml0KSB7CiAgICAgICAgY2F0ZWdvcmllcyA9IHJlcG8uY2F0ZWdvcmllcygpCiAgICAgICAgcHJvZHVjdHMgPSByZXBvLnByb2R1Y3RzKCkKICAgIH0KCiAgICBDb2x1bW4oCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAudmVydGljYWxTY3JvbGwocmVtZW1iZXJTY3JvbGxTdGF0ZSgpKQogICAgICAgICAgICAucGFkZGluZygxNi5kcCksCiAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDEyLmRwKQogICAgKSB7CiAgICAgICAgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcud2l6YXJkX3RpdGxlKSwgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZCwgZm9udFNpemUgPSAyMC5zcCwgY29sb3IgPSBOYXZ5KQogICAgICAgIERlbW9CYWRnZSgpCgogICAgICAgIGlmIChyZXN1bHRzID09IG51bGwpIHsKICAgICAgICAgICAgVGV4dCh0ZXh0ID0gIiR7c3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcud2l6YXJkX3N0ZXApfSAke3N0ZXAgKyAxfSAke3N0cmluZ1Jlc291cmNlKFIuc3RyaW5nLndpemFyZF9vZil9ICR7U2VhcmNoV2l6YXJkLlNURVBfQ09VTlR9IiwgY29sb3IgPSBNdXRlZCwgZm9udFNpemUgPSAxMy5zcCkKICAgICAgICAgICAgVGV4dCh0ZXh0ID0gU2VhcmNoV2l6YXJkLnN0ZXBUaXRsZShsYW5nLCBzdGVwKSwgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsIGNvbG9yID0gTmF2eSkKCiAgICAgICAgICAgIHdoZW4gKHN0ZXApIHsKICAgICAgICAgICAgICAgIDAgLT4gewogICAgICAgICAgICAgICAgICAgIFJvdyhob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSkgewogICAgICAgICAgICAgICAgICAgICAgICBDb3VudHJ5Q2hpcCgiSVIiLCBzZWxlY3Rpb24ub3JpZ2luID09ICJJUiIpIHsgc2VsZWN0aW9uID0gc2VsZWN0aW9uLmNvcHkob3JpZ2luID0gIklSIikgfQogICAgICAgICAgICAgICAgICAgICAgICBDb3VudHJ5Q2hpcCgiVFIiLCBzZWxlY3Rpb24ub3JpZ2luID09ICJUUiIpIHsgc2VsZWN0aW9uID0gc2VsZWN0aW9uLmNvcHkob3JpZ2luID0gIlRSIikgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIDEgLT4gewogICAgICAgICAgICAgICAgICAgIFJvdyhob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSkgewogICAgICAgICAgICAgICAgICAgICAgICBDb3VudHJ5Q2hpcCgiSVIiLCBzZWxlY3Rpb24uZGVzdGluYXRpb24gPT0gIklSIikgeyBzZWxlY3Rpb24gPSBzZWxlY3Rpb24uY29weShkZXN0aW5hdGlvbiA9ICJJUiIpIH0KICAgICAgICAgICAgICAgICAgICAgICAgQ291bnRyeUNoaXAoIlRSIiwgc2VsZWN0aW9uLmRlc3RpbmF0aW9uID09ICJUUiIpIHsgc2VsZWN0aW9uID0gc2VsZWN0aW9uLmNvcHkoZGVzdGluYXRpb24gPSAiVFIiKSB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgMiAtPiB7CiAgICAgICAgICAgICAgICAgICAgY2F0ZWdvcmllcy5mb3JFYWNoIHsgYyAtPgogICAgICAgICAgICAgICAgICAgICAgICBDYXJkKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5wYWRkaW5nKHZlcnRpY2FsID0gNC5kcCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvcnMgPSBDYXJkRGVmYXVsdHMuY2FyZENvbG9ycyhjb250YWluZXJDb2xvciA9IGlmIChzZWxlY3Rpb24uY2F0ZWdvcnlJZCA9PSBjLmlkKSBjb20udGVqYXJhdG5hbWEuYXBwLnVpLnRoZW1lLlR1cnF1b2lzZS5jb3B5KGFscGhhID0gMC4yZikgZWxzZSBDYXJkQ29sb3IpCiAgICAgICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0geyBzZWxlY3Rpb24gPSBzZWxlY3Rpb24uY29weShjYXRlZ29yeUlkID0gYy5pZCkgfSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQodGV4dCA9IGMubmFtZShsYW5nKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIDMgLT4gewogICAgICAgICAgICAgICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKAogICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IHNlbGVjdGlvbi5wcm9kdWN0VHlwZSwKICAgICAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgc2VsZWN0aW9uID0gc2VsZWN0aW9uLmNvcHkocHJvZHVjdFR5cGUgPSBpdCkgfSwKICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcud2l6YXJkX3Byb2R1Y3RfdHlwZSkpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGVycm9yPy5sZXQgeyBUZXh0KHRleHQgPSBpdCwgY29sb3IgPSBjb20udGVqYXJhdG5hbWEuYXBwLnVpLnRoZW1lLk11dGVkKSB9CgogICAgICAgICAgICBSb3coaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCkpIHsKICAgICAgICAgICAgICAgIGlmIChzdGVwID4gMCkgewogICAgICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgc3RlcC0tOyBlcnJvciA9IG51bGwgfSkgeyBUZXh0KHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy53aXphcmRfcHJldiksIGNvbG9yID0gUHVycGxlKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBCdXR0b24ob25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICB2YWwgZXJyID0gU2VhcmNoV2l6YXJkLnZhbGlkYXRlKHN0ZXAsIHNlbGVjdGlvbiwgbGFuZykKICAgICAgICAgICAgICAgICAgICBpZiAoZXJyICE9IG51bGwpIHsgZXJyb3IgPSBlcnI7IHJldHVybkBCdXR0b24gfQogICAgICAgICAgICAgICAgICAgIGVycm9yID0gbnVsbAogICAgICAgICAgICAgICAgICAgIGlmIChzdGVwIDwgU2VhcmNoV2l6YXJkLlNURVBfQ09VTlQgLSAxKSBzdGVwKysKICAgICAgICAgICAgICAgICAgICBlbHNlIHJlc3VsdHMgPSBTZWFyY2hXaXphcmQuZmlsdGVyUHJvZHVjdHMocHJvZHVjdHMsIHNlbGVjdGlvbikKICAgICAgICAgICAgICAgIH0pIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KHRleHQgPSBpZiAoc3RlcCA9PSBTZWFyY2hXaXphcmQuU1RFUF9DT1VOVCAtIDEpIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLndpemFyZF9maW5pc2gpIGVsc2Ugc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcud2l6YXJkX25leHQpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcud2l6YXJkX3Jlc3VsdHMpLCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkLCBjb2xvciA9IE5hdnkpCiAgICAgICAgICAgIHJlc3VsdHMhIS5mb3JFYWNoIHsgcCAtPgogICAgICAgICAgICAgICAgQ2FyZChjb2xvcnMgPSBDYXJkRGVmYXVsdHMuY2FyZENvbG9ycyhjb250YWluZXJDb2xvciA9IENhcmRDb2xvcikpIHsKICAgICAgICAgICAgICAgICAgICBDb2x1bW4obW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKDEyLmRwKSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDQuZHApKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQodGV4dCA9IHAubmFtZShsYW5nKSwgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsIGNvbG9yID0gTmF2eSkKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCh0ZXh0ID0gIiR7c3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcucHJpY2VfaXJhbil9OiAke1ByaWNlRm9ybWF0dGVyLmZvcm1hdFByaWNlKHAuaXJhblByaWNlLCAiVG9tYW4iKX0iLCBmb250U2l6ZSA9IDEzLnNwKQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KHRleHQgPSAiJHtzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5wcmljZV90dXJrZXkpfTogJHtQcmljZUZvcm1hdHRlci5mb3JtYXRQcmljZShwLnR1cmtleVByaWNlLCAiVFJZIil9IiwgZm9udFNpemUgPSAxMy5zcCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0geyByZXN1bHRzID0gbnVsbDsgc3RlcCA9IDA7IHNlbGVjdGlvbiA9IFNlYXJjaFdpemFyZFNlbGVjdGlvbigpIH0pIHsKICAgICAgICAgICAgICAgIFRleHQodGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLndpemFyZF9yZXN0YXJ0KSwgY29sb3IgPSBQdXJwbGUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIENvdW50cnlDaGlwKGNvZGU6IFN0cmluZywgc2VsZWN0ZWQ6IEJvb2xlYW4sIG9uQ2xpY2s6ICgpIC0+IFVuaXQpIHsKICAgIGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbigKICAgICAgICBvbkNsaWNrID0gb25DbGljaywKICAgICAgICBjb2xvcnMgPSBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b25EZWZhdWx0cy5idXR0b25Db2xvcnMoCiAgICAgICAgICAgIGNvbnRhaW5lckNvbG9yID0gaWYgKHNlbGVjdGVkKSBjb20udGVqYXJhdG5hbWEuYXBwLnVpLnRoZW1lLlB1cnBsZSBlbHNlIGNvbS50ZWphcmF0bmFtYS5hcHAudWkudGhlbWUuUHVycGxlTGlnaHQsCiAgICAgICAgICAgIGNvbnRlbnRDb2xvciA9IGlmIChzZWxlY3RlZCkgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvci5XaGl0ZSBlbHNlIGNvbS50ZWphcmF0bmFtYS5hcHAudWkudGhlbWUuUHVycGxlCiAgICAgICAgKSwKICAgICAgICBzaGFwZSA9IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUoOTk5LmRwKQogICAgKSB7IFRleHQodGV4dCA9IGNvZGUpIH0KfQ==
+package com.tejaratnama.app.ui.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.tejaratnama.app.R
+import com.tejaratnama.app.data.model.Product
+import com.tejaratnama.app.data.repository.MarketRepository
+import com.tejaratnama.app.ui.components.DemoBadge
+import com.tejaratnama.app.ui.theme.Card as CardColor
+import com.tejaratnama.app.ui.theme.Muted
+import com.tejaratnama.app.ui.theme.Navy
+import com.tejaratnama.app.ui.theme.Purple
+import com.tejaratnama.app.ui.theme.PurpleLight
+import com.tejaratnama.app.util.PriceFormatter
+import com.tejaratnama.app.util.SearchWizard
+import com.tejaratnama.app.util.SearchWizardSelection
+import androidx.compose.ui.res.stringResource
+
+@Composable
+fun SearchWizardScreen(repo: MarketRepository, lang: String) {
+    var step by remember { mutableStateOf(0) }
+    var selection by remember { mutableStateOf(SearchWizardSelection()) }
+    var products by remember { mutableStateOf<List<Product>>(emptyList()) }
+    var categories by remember { mutableStateOf<List<com.tejaratnama.app.data.model.Category>>(emptyList()) }
+    var loading by remember { mutableStateOf(false) }
+    var error by remember { mutableStateOf<String?>(null) }
+    var results by remember { mutableStateOf<List<Product>?>(null) }
+
+    LaunchedEffect(Unit) {
+        categories = repo.categories()
+        products = repo.products()
+    }
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        Text(text = stringResource(R.string.wizard_title), fontWeight = FontWeight.Bold, fontSize = 20.sp, color = Navy)
+        DemoBadge()
+
+        if (results == null) {
+            Text(text = "${stringResource(R.string.wizard_step)} ${step + 1} ${stringResource(R.string.wizard_of)} ${SearchWizard.STEP_COUNT}", color = Muted, fontSize = 13.sp)
+            Text(text = SearchWizard.stepTitle(lang, step), fontWeight = FontWeight.SemiBold, color = Navy)
+
+            when (step) {
+                0 -> {
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        CountryChip("IR", selection.origin == "IR") { selection = selection.copy(origin = "IR") }
+                        CountryChip("TR", selection.origin == "TR") { selection = selection.copy(origin = "TR") }
+                    }
+                }
+                1 -> {
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        CountryChip("IR", selection.destination == "IR") { selection = selection.copy(destination = "IR") }
+                        CountryChip("TR", selection.destination == "TR") { selection = selection.copy(destination = "TR") }
+                    }
+                }
+                2 -> {
+                    categories.forEach { c ->
+                        Card(
+                            modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
+                            colors = CardDefaults.cardColors(containerColor = if (selection.categoryId == c.id) com.tejaratnama.app.ui.theme.Turquoise.copy(alpha = 0.2f) else CardColor)
+                        ) {
+                            TextButton(onClick = { selection = selection.copy(categoryId = c.id) }) {
+                                Text(text = c.name(lang))
+                            }
+                        }
+                    }
+                }
+                3 -> {
+                    OutlinedTextField(
+                        value = selection.productType,
+                        onValueChange = { selection = selection.copy(productType = it) },
+                        label = { Text(stringResource(R.string.wizard_product_type)) },
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
+            }
+
+            error?.let { Text(text = it, color = com.tejaratnama.app.ui.theme.Muted) }
+
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                if (step > 0) {
+                    TextButton(onClick = { step--; error = null }) { Text(text = stringResource(R.string.wizard_prev), color = Purple) }
+                }
+                Button(onClick = {
+                    val err = SearchWizard.validate(step, selection, lang)
+                    if (err != null) { error = err; return@Button }
+                    error = null
+                    if (step < SearchWizard.STEP_COUNT - 1) step++
+                    else results = SearchWizard.filterProducts(products, selection)
+                }) {
+                    Text(text = if (step == SearchWizard.STEP_COUNT - 1) stringResource(R.string.wizard_finish) else stringResource(R.string.wizard_next))
+                }
+            }
+        } else {
+            Text(text = stringResource(R.string.wizard_results), fontWeight = FontWeight.Bold, color = Navy)
+            results!!.forEach { p ->
+                Card(colors = CardDefaults.cardColors(containerColor = CardColor)) {
+                    Column(modifier = Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(text = p.name(lang), fontWeight = FontWeight.SemiBold, color = Navy)
+                        Text(text = "${stringResource(R.string.price_iran)}: ${PriceFormatter.formatPrice(p.iranPrice, "Toman")}", fontSize = 13.sp)
+                        Text(text = "${stringResource(R.string.price_turkey)}: ${PriceFormatter.formatPrice(p.turkeyPrice, "TRY")}", fontSize = 13.sp)
+                    }
+                }
+            }
+            TextButton(onClick = { results = null; step = 0; selection = SearchWizardSelection() }) {
+                Text(text = stringResource(R.string.wizard_restart), color = Purple)
+            }
+        }
+    }
+}
+
+@Composable
+private fun CountryChip(code: String, selected: Boolean, onClick: () -> Unit) {
+    androidx.compose.material3.Button(
+        onClick = onClick,
+        colors = androidx.compose.material3.ButtonDefaults.buttonColors(
+            containerColor = if (selected) com.tejaratnama.app.ui.theme.Purple else com.tejaratnama.app.ui.theme.PurpleLight,
+            contentColor = if (selected) androidx.compose.ui.graphics.Color.White else com.tejaratnama.app.ui.theme.Purple
+        ),
+        shape = androidx.compose.foundation.shape.RoundedCornerShape(999.dp)
+    ) { Text(text = code) }
+}
