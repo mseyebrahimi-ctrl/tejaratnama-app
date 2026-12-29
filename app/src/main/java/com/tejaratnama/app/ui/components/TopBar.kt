@@ -26,7 +26,7 @@ import com.tejaratnama.app.ui.theme.PurpleLight
 import androidx.compose.ui.res.stringResource
 
 @Composable
-fun TopBar(title: String, lang: String, onLanguageChange: (String) -> Unit, onHelpClick: () -> Unit) {
+fun TopBar(title: String, lang: String, onLanguageChange: (String) -> Unit, onHelpClick: () -> Unit, onMenuClick: () -> Unit = {}) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -37,6 +37,9 @@ fun TopBar(title: String, lang: String, onLanguageChange: (String) -> Unit, onHe
     ) {
         Text(text = title, color = Color.White, fontWeight = FontWeight.Bold, fontSize = 18.sp)
         Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            TextButton(onClick = onMenuClick) {
+                Text(text = "☰", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+            }
             TextButton(onClick = onHelpClick) {
                 Text(text = stringResource(R.string.help_menu), color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp)
             }
