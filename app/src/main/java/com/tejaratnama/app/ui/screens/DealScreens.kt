@@ -86,7 +86,10 @@ fun DealHubScreen(
     lang: String,
     onRegister: () -> Unit,
     onTrack: () -> Unit,
-    onSafeDeal: () -> Unit
+    onSafeDeal: () -> Unit,
+    onOrg: () -> Unit,
+    onWizard: () -> Unit,
+    onDashboard: () -> Unit
 ) {
     Column(
         modifier = Modifier
@@ -107,6 +110,17 @@ fun DealHubScreen(
         }
         TextButton(onClick = onSafeDeal) {
             Text(text = stringResource(R.string.safe_deal_view), color = Purple)
+        }
+        if (com.tejaratnama.app.config.OrgConfig.ORG_ENABLED) {
+            Button(onClick = onOrg, modifier = Modifier.fillMaxWidth()) {
+                Text(text = stringResource(R.string.deal_org_button))
+            }
+        }
+        Button(onClick = onWizard, modifier = Modifier.fillMaxWidth()) {
+            Text(text = stringResource(R.string.deal_wizard_button))
+        }
+        Button(onClick = onDashboard, modifier = Modifier.fillMaxWidth()) {
+            Text(text = stringResource(R.string.deal_dashboard_button))
         }
     }
 }
