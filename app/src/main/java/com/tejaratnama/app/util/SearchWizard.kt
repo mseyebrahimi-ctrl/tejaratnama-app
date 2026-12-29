@@ -3,45 +3,57 @@ package com.tejaratnama.app.util
 import com.tejaratnama.app.data.model.Product
 
 data class SearchWizardSelection(
-    val origin: String = "",
-    val destination: String = "",
     val categoryId: Int = 0,
-    val productType: String = ""
+    val productType: String = "",
+    val brand: String = "",
+    val spec: String = "",
+    val market: String = "",
+    val purchaseType: String = "",
+    val consumption: String = "",
+    val quantity: String = "",
+    val budget: String = ""
 )
 
 object SearchWizard {
-    const val STEP_COUNT = 4
+    const val STEP_COUNT = 9
+
+    val STEP_KEYS = arrayOf(
+        "category_id", "product_type", "brand_id", "spec",
+        "market", "purchase_type", "consumption", "quantity", "budget"
+    )
+
+    fun stepKey(step: Int): String =
+        if (step in STEP_KEYS.indices) STEP_KEYS[step] else ""
 
     fun stepTitle(lang: String, step: Int): String {
         val fa = lang == "fa"
-        return when (step) {
-            0 -> if (fa) "کشور مبدأ" else "Menşe ülke"
-            1 -> if (fa) "کشور مقصد" else "Hedef ülke"
-            2 -> if (fa) "دسته‌بندی" else "Kategori"
-            3 -> if (fa) "نوع کالا" else "Ürün türü"
-            else -> ""
-        }
+        val faTitles = arrayOf(
+            "دسته‌بندی", "نوع کالا", "برند", "مشخصات/سایز",
+            "بازار هدف", "نوع خرید", "مصرف نهایی", "تیراژ", "سقف بودجه"
+        )
+        val trTitles = arrayOf(
+            "Kategori", "Ürün türü", "Marka", "Özellik/Boyut",
+            "Hedef pazar", "Alım türü", "Son kullanım", "Adet/Miktar", "Bütçe üst sınırı"
+        )
+        val titles = if (fa) faTitles else trTitles
+        return if (step in titles.indices) titles[step] else ""
     }
 
-    fun stepKey(step: Int): String = when (step) {
-        0 -> "origin"
-        1 -> "destination"
-        2 -> "category"
-        3 -> "productType"
-        else -> ""
-    }
+    fun stepTitleFa(step: Int): String = stepTitle("fa", step)
 
     fun validate(step: Int, selection: SearchWizardSelection, lang: String): String? {
         val fa = lang == "fa"
+        val msg = if (fa) "لطفاً یک گزینه انتخاب کنید." else "Lütfen bir seçenek seçin."
         return when (step) {
-            0 -> if (selection.origin.isBlank()) (if (fa) "لطفاً کشور مبدأ را انتخاب کنید." else "Lütfen menşe ülkeyi seçin.") else null
-            1 -> {
-                if (selection.destination.isBlank()) (if (fa) "لطفاً کشور مقصد را انتخاب کنید." else "Lütfen hedef ülkeyi seçin.")
-                else if (selection.destination == selection.origin) (if (fa) "کشور مبدأ و مقصد نمی‌توانند یکسان باشند." else "Menşe ve hedef ülke aynı olamaz.")
-                else null
-            }
-            2 -> if (selection.categoryId <= 0) (if (fa) "لطفاً دسته‌بندی را انتخاب کنید." else "Lütfen kategori seçin.") else null
-            3 -> if (selection.productType.isBlank()) (if (fa) "لطفاً نوع کالا را انتخاب کنید." else "Lütfen ürün türünü seçin.") else null
+            0 -> if (selection.categoryId <= 0) msg else null
+            1 -> if (selection.productType.isBlank()) msg else null
+            2 -> if (selection.brand.isBlank()) msg else null
+            3 -> if (selection.spec.isBlank()) msg else null
+            4 -> if (selection.market.isBlank()) msg else null
+            5 -> if (selection.purchaseType.isBlank()) msg else null
+            6 -> if (selection.consumption.isBlank()) msg else null
+            7 -> if (selection.quantity.isBlank()) msg else null
+            8 -> if (selection.budget.isBlank()) msg else null
             else -> null
         }
     }
